@@ -152,7 +152,11 @@ export type APPLICATION = {
     renderImages: (document: Document) => HTMLImageElement[];
     listen: (document: Document) => Promise<boolean>;
     getAsset: (folder: string) => MODEL["Data"]["Asset"];
-    getFile: (folder: string, spreadsheet: string) => Promise<string>;
+    getFile: (
+      folder: string,
+      spreadsheet: string,
+      minify?: boolean,
+    ) => Promise<string>;
     run: () => Promise<boolean>;
   };
 };

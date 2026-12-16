@@ -218,7 +218,8 @@ async getTip(matchId) {
 
 - Add `-- -port <n>` to `81:dev` to choose the port. Browsers keep separate data for each port.
 - **The build is one file, with everything inside**, including the images and the sound. Double-click it to play, send it alone or put it on any static host. It only needs the internet for the fonts and the sheet.
-- `81:dev` serves the same file, built again on each reload.
+- The build is minified: the page, the style and the script.
+- `81:dev` serves the same file without minifying it, so that it can be read in the browser's tools, and builds it again on each reload.
 - `81:build` has the address of the real sheet, in `package.json`. To try a sheet while developing, use a copy: `npm run 81:dev -- -spreadsheet <address>`.
 - The page is in `8-APPLICATION/81-web/dev`: `index.html`, `index.css` and `index.js`.
 - To use other assets, give another folder with `-assets`. `getFile` puts the `.json` files in the page, with each `.webp`, `.svg` and `.mp3` file in place of its address.

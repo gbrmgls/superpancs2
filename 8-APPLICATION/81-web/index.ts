@@ -1,4 +1,4 @@
-import { build } from "esbuild";
+import { build, transform } from "esbuild";
 import { once } from "node:events";
 import fs from "node:fs";
 import http from "node:http";
@@ -31,7 +31,7 @@ const web: MODEL["APPLICATION"]["web"] = {
     ) as MODEL["Data"]["Asset"];
   },
 
-  async getFile(folder, spreadsheet) {
+  async getFile(folder, spreadsheet, minify = false) {
     const dev = path.resolve(import.meta.dirname, "dev");
     const types: { [extension: string]: string } = {
       ".webp": "image/webp",
@@ -54,6 +54,7 @@ const web: MODEL["APPLICATION"]["web"] = {
       entryPoints: [path.join(dev, "index.js")],
       write: false,
       bundle: true,
+      minify,
       format: "iife",
       platform: "browser",
       target: "es2022",
@@ -62,10 +63,13 @@ const web: MODEL["APPLICATION"]["web"] = {
         "process.env.ASSETS": asset,
       },
     });
-    const style = fs.readFileSync(path.join(dev, "index.css"), "utf8");
+    const page = fs.readFileSync(path.join(dev, "index.html"), "utf8");
+    const css = fs.readFileSync(path.join(dev, "index.css"), "utf8");
+    const style = minify
+      ? (await transform(css, { loader: "css", minify })).code.trim()
+      : css;
 
-    return fs
-      .readFileSync(path.join(dev, "index.html"), "utf8")
+    return (minify ? page.replace(/\s+/g, " ").trim() : page)
       .replace(
         '<link rel="stylesheet" href="index.css" />',
         () => `<style>${style}</style>`,
@@ -131,7 +135,10 @@ const web: MODEL["APPLICATION"]["web"] = {
 
     fs.rmSync(output, { recursive: true, force: true });
     fs.mkdirSync(output);
-    fs.writeFileSync(file, await this.getFile(`${assets}`, `${spreadsheet}`));
+    fs.writeFileSync(
+      file,
+      await this.getFile(`${assets}`, `${spreadsheet}`, true),
+    );
     console.log(file);
 
     return true;

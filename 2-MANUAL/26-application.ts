@@ -2707,7 +2707,9 @@ const APPLICATION: MODEL["MANUAL"]["APPLICATION"] = {
       const folder = "./environment/assets";
       const spreadsheet = "http://localhost:1/exec";
       const file = await layer.getFile(folder, spreadsheet);
+      const minifiedFile = await layer.getFile(folder, spreadsheet, true);
       const { document } = new JSDOM(file).window;
+      const { document: minifiedDocument } = new JSDOM(minifiedFile).window;
       const { cards, rivals, sounds } = layer.getAsset(folder);
       const addresses = [
         ...cards.map(({ images }) => images.front),
@@ -2731,6 +2733,20 @@ const APPLICATION: MODEL["MANUAL"]["APPLICATION"] = {
           (address) =>
             !file.includes(`"${address}"`) &&
             file.includes(fs.readFileSync(`${folder}/${address}`, "base64")),
+        ),
+        minifyPage: ["style", "script"].every(
+          (tag) =>
+            minifiedDocument.querySelectorAll(tag).length == 1 &&
+            `${minifiedDocument.querySelector(tag)?.textContent}`.length <
+              `${document.querySelector(tag)?.textContent}`.length,
+        ),
+        keepEveryElementMinified:
+          minifiedDocument.querySelectorAll("*").length ==
+          document.querySelectorAll("*").length,
+        keepEveryAssetMinified: addresses.every((address) =>
+          minifiedFile.includes(
+            fs.readFileSync(`${folder}/${address}`, "base64"),
+          ),
         ),
       };
     },
