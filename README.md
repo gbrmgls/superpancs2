@@ -210,17 +210,18 @@ async getTip(matchId) {
 
 ## 8-APPLICATION
 
-| Command            | What it does                                                         |
-| ------------------ | -------------------------------------------------------------------- |
-| `npm run 81:dev`   | Serves the page on the first free port from 8000. Reload for changes |
-| `npm run 81:build` | Builds the page into `8-APPLICATION/81-web/build`                    |
-| `npm run 81:test`  | Tests every layer                                                    |
+| Command            | What it does                                                   |
+| ------------------ | -------------------------------------------------------------- |
+| `npm run 81:dev`   | Serves the page on `http://localhost:8000`. Reload for changes |
+| `npm run 81:build` | Builds the game into `8-APPLICATION/81-web/build/index.html`   |
+| `npm run 81:test`  | Tests every layer                                              |
 
 - Add `-- -port <n>` to `81:dev` to choose the port. Browsers keep separate data for each port.
-- The files in `build` can be put on any static host. They need no program running on the server. Opened straight from the disk, the game has no sound, because browsers don't let such a page read files.
+- **The build is one file, with everything inside**, including the images and the sound. Double-click it to play, send it alone or put it on any static host. It only needs the internet for the fonts and the sheet.
+- `81:dev` serves the same file, built again on each reload.
 - `81:build` has the address of the real sheet, in `package.json`. To try a sheet while developing, use a copy: `npm run 81:dev -- -spreadsheet <address>`.
 - The page is in `8-APPLICATION/81-web/dev`: `index.html`, `index.css` and `index.js`.
-- To use other assets, give another folder with `-assets`. The build puts the `.json` files inside `index.js` and copies `img` and `audio`.
+- To use other assets, give another folder with `-assets`. `getFile` puts the `.json` files in the page, with each `.webp`, `.svg` and `.mp3` file in place of its address.
 - To add a recording, save it in `environment/assets/audio` with the path that its line has in `lines.json`. A line without its recording is only shown.
 - To change an effect or the music, replace its file. Music repeats every `loopDuration` seconds, and its file must go on for 0.4 seconds more, repeating the start, so that nobody hears the cut.
 - **An application only translates.** It adds only the checks that `OPERATION` can't make.
@@ -235,7 +236,7 @@ Every push to `main` runs `.github/workflows/81-web.yml`, which tests every laye
 It needs one setting, only once: in the repo on GitHub, **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 
 - **The published page uses the real sheet**, because it comes from `81:build`.
-- **Keep every address in the page relative**, as in `img/cards`, never `/img/cards`, because the page is inside a folder with the name of the repo.
+- The whole file, about 29 MB, loads before the game starts, so keep new images and recordings small.
 
 ### The Google Sheet
 

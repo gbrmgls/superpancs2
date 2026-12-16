@@ -1,5 +1,7 @@
-import { context } from "esbuild";
+import { build } from "esbuild";
+import { once } from "node:events";
 import fs from "node:fs";
+import http from "node:http";
 import path from "node:path";
 import type { MODEL } from "../../1-MODEL/index.ts";
 import PROCEDURE from "../../3-PROCEDURE/index.ts";
@@ -29,20 +31,63 @@ const web: MODEL["APPLICATION"]["web"] = {
     ) as MODEL["Data"]["Asset"];
   },
 
+  async getFile(folder, spreadsheet) {
+    const dev = path.resolve(import.meta.dirname, "dev");
+    const types: { [extension: string]: string } = {
+      ".webp": "image/webp",
+      ".svg": "image/svg+xml",
+      ".mp3": "audio/mpeg",
+    };
+    const asset = JSON.stringify(this.getAsset(folder), (_, value) => {
+      const type = types[path.extname(`${value}`)];
+      const file = path.join(folder, `${value}`);
+
+      if (!type) {
+        return value;
+      }
+
+      return fs.existsSync(file)
+        ? `data:${type};base64,${fs.readFileSync(file, "base64")}`
+        : "";
+    });
+    const { outputFiles } = await build({
+      entryPoints: [path.join(dev, "index.js")],
+      write: false,
+      bundle: true,
+      format: "iife",
+      platform: "browser",
+      target: "es2022",
+      define: {
+        "process.env.SPREADSHEET": JSON.stringify(spreadsheet),
+        "process.env.ASSETS": asset,
+      },
+    });
+    const style = fs.readFileSync(path.join(dev, "index.css"), "utf8");
+
+    return fs
+      .readFileSync(path.join(dev, "index.html"), "utf8")
+      .replace(
+        '<link rel="stylesheet" href="index.css" />',
+        () => `<style>${style}</style>`,
+      )
+      .replace(
+        '<script defer src="index.js"></script>',
+        () => `<script>${outputFiles[0].text}</script>`,
+      );
+  },
+
   async run() {
     const {
       mode,
       assets,
       spreadsheet = "",
-      port,
+      port = 8000,
     } = PROCEDURE.conversion.argsToJson(process.argv.slice(2), [
       "mode",
       "assets",
       "spreadsheet",
       "port",
     ]);
-    const isDev = mode == "dev";
-    const givenPort = port === undefined ? undefined : Number(port);
 
     if (mode != "dev" && mode != "build") {
       throw new Error(`mode must be dev, build or test, got "${mode}"`);
@@ -55,67 +100,39 @@ const web: MODEL["APPLICATION"]["web"] = {
     }
 
     if (
-      givenPort !== undefined &&
-      (!Number.isInteger(givenPort) || givenPort < 1 || givenPort > 65535)
+      !Number.isInteger(Number(port)) ||
+      Number(port) < 1 ||
+      Number(port) > 65535
     ) {
       throw new Error(`port must be a number from 1 to 65535, got "${port}"`);
     }
 
-    const dev = path.resolve(import.meta.dirname, "dev");
-    const folder = path.resolve(`${assets}`);
-    const output = isDev ? folder : path.resolve(import.meta.dirname, "build");
+    if (mode == "dev") {
+      const server = http.createServer((_, response) =>
+        this.getFile(`${assets}`, `${spreadsheet}`).then(
+          (file) =>
+            response
+              .setHeader("Content-Type", "text/html; charset=utf-8")
+              .end(file),
+          (error) => response.writeHead(500).end(error.message),
+        ),
+      );
 
-    const builder = await context({
-      entryPoints: ["index.html", "index.css", "index.js"].map((name) =>
-        path.join(dev, name),
-      ),
-      outdir: output,
-      loader: { ".html": "copy", ".css": "copy" },
-      write: !isDev,
-      bundle: true,
-      minify: !isDev,
-      format: "iife",
-      platform: "browser",
-      target: "es2022",
-      define: {
-        "process.env.SPREADSHEET": JSON.stringify(spreadsheet),
-      },
-      plugins: [
-        {
-          name: "assets",
-          setup: ({ onResolve, onLoad }) => {
-            onResolve({ filter: /^assets$/ }, () => ({
-              path: "assets",
-              namespace: "assets",
-            }));
-            onLoad({ filter: /^assets$/, namespace: "assets" }, () => ({
-              contents: JSON.stringify(this.getAsset(folder)),
-              loader: "json",
-            }));
-          },
-        },
-      ],
-    });
-
-    if (isDev) {
-      const server = await builder.serve({ servedir: output, port: givenPort });
-
+      await once(server.listen(Number(port), "localhost"), "listening");
       console.log(
-        `http://localhost:${server.port}${spreadsheet == "" ? "" : ` (sends sign-ups to ${spreadsheet})`}`,
+        `http://localhost:${port}${spreadsheet == "" ? "" : ` (sends sign-ups to ${spreadsheet})`}`,
       );
 
       return true;
     }
 
+    const output = path.resolve(import.meta.dirname, "build");
+    const file = path.join(output, "index.html");
+
     fs.rmSync(output, { recursive: true, force: true });
-    ["img", "audio"].map((name) =>
-      fs.cpSync(path.join(folder, name), path.join(output, name), {
-        recursive: true,
-      }),
-    );
-    await builder.rebuild();
-    await builder.dispose();
-    console.log(output);
+    fs.mkdirSync(output);
+    fs.writeFileSync(file, await this.getFile(`${assets}`, `${spreadsheet}`));
+    console.log(file);
 
     return true;
   },

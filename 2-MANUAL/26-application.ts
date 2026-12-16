@@ -2703,6 +2703,37 @@ const APPLICATION: MODEL["MANUAL"]["APPLICATION"] = {
         rejectMissingFolder: missingFolderError instanceof Error,
       };
     },
+    getFile: async () => {
+      const folder = "./environment/assets";
+      const spreadsheet = "http://localhost:1/exec";
+      const file = await layer.getFile(folder, spreadsheet);
+      const { document } = new JSDOM(file).window;
+      const { cards, rivals, sounds } = layer.getAsset(folder);
+      const addresses = [
+        ...cards.map(({ images }) => images.front),
+        ...rivals.map(({ images }) => images.neutral),
+        ...sounds.map(({ audio }) => audio),
+      ];
+
+      return {
+        bundleGame: file.includes("Ora-pro-n"),
+        giveSpreadsheetAddress: file.includes(`"${spreadsheet}"`),
+        needNoOtherFile:
+          document.querySelectorAll(
+            "script[src], link[rel=stylesheet]:not([href^=https])",
+          ).length == 0,
+        keepWholeScript: document.querySelectorAll("script").length == 1,
+        haveStyle:
+          document.querySelector("style")?.textContent ==
+          fs.readFileSync("./8-APPLICATION/81-web/dev/index.css", "utf8"),
+        askForNoMissingFile: !/"(img|audio)\/[^"]+"/.test(file),
+        haveEveryAsset: addresses.every(
+          (address) =>
+            !file.includes(`"${address}"`) &&
+            file.includes(fs.readFileSync(`${folder}/${address}`, "base64")),
+        ),
+      };
+    },
     run: async () => {
       const folder = "./environment/assets";
       const startTimeout = 15000;
@@ -2728,20 +2759,12 @@ const APPLICATION: MODEL["MANUAL"]["APPLICATION"] = {
             () => false,
           ),
         );
-        const script = await fetch(`${page}/index.js`).then((response) =>
-          response.text(),
-        );
-        const [card] = COMPONENT.asset.getCard(["24"]);
-        const [line] = COMPONENT.asset.getLine("narrator", "match-start");
-        const image = await fetch(`${page}/${card.images.front}`);
-        const sound = await fetch(`${page}/${line.audio}`);
+        const file = await fetch(page).then((response) => response.text());
 
         return {
           servePage: started,
-          bundleGame: script.includes("Ora-pro-n"),
-          giveSpreadsheetAddress: script.includes(`"${spreadsheet}"`),
-          serveImages: image.ok,
-          serveSounds: sound.ok,
+          bundleGame: file.includes("Ora-pro-n"),
+          giveSpreadsheetAddress: file.includes(`"${spreadsheet}"`),
         };
       } finally {
         program.kill();

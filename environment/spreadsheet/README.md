@@ -34,7 +34,7 @@ If that deployment isn't in the list, make a new one, from step 4 of the next pa
 5. Click **Implantar** and authorize it. The script only asks for access to this sheet.
 6. Copy the **URL do app da Web**, which ends in `/exec`.
 7. In `package.json`, put it after `-spreadsheet` in `81:build`, in place of the old one.
-8. Run `npm run 81:build` and publish the files of `8-APPLICATION/81-web/build`.
+8. Run `npm run 81:build` and publish `8-APPLICATION/81-web/build/index.html`.
 
 ## Check that it works
 

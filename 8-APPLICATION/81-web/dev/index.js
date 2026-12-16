@@ -2186,6 +2186,6 @@ if (typeof window != "undefined") {
     spreadsheet: process.env.SPREADSHEET,
     clockOffset: 0,
   });
-  COMPONENT.asset.updateAsset(require("assets"));
+  COMPONENT.asset.updateAsset(process.env.ASSETS);
   web.listen(document);
 }
