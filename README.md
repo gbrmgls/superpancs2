@@ -43,17 +43,18 @@ getTip(matchId: MODEL["Data"]["Match"]["id"]): MODEL["Data"]["Attribute"][];
 
 ## 2-MANUAL
 
-Each file is named after the one it tests: `manual_61-game.ts` tests `61-game.ts`.
+Each file has the tests of one layer, in one constant with the layer's name: in `24-system.ts`, `SYSTEM.game` tests `61-game.ts`.
 
 - Each method has one test, which returns named results: `{ startMatch: true }`.
 - A test creates its own data, deletes it in `finally` and shares nothing with other tests.
+- **Nothing goes outside the slices.** A test declares everything it uses inside itself, even when other tests repeat it. Never write a shared helper.
 - Break the method once, to be sure that its test fails.
 - Tests can call every layer. Never add a method or a slice that only tests use.
 - The page is tested without a browser, in jsdom, which has no layout, motion or sound. Check those by playing.
 
 ### Example: the test
 
-In `manual_61-game.ts`. `OPERATION` needs one too.
+In `SYSTEM.game`, in `24-system.ts`. `OPERATION` needs one too.
 
 ```ts
 getTip: async () => {
@@ -227,6 +228,15 @@ async getTip(matchId) {
 - **Multiply every wait by the `pace` of the settings**: `1` is the normal speed, `0.5` is twice as fast, and tests use `0`.
 - **Use the sizes and shadows at the top of `index.css`.** Each screen size has one block, at the end of the file, so a rule that must win over a shared class names both, as in `.fan.showcase-fan`.
 
+### GitHub Pages
+
+Every push to `main` runs `.github/workflows/81-web.yml`, which tests every layer, builds the page and puts it on GitHub Pages. If a test fails, the page that is already there stays. To publish again without a push, run the workflow `81-web` in the Actions tab.
+
+It needs one setting, only once: in the repo on GitHub, **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+
+- **The published page uses the real sheet**, because it comes from `81:build`.
+- **Keep every address in the page relative**, as in `img/cards`, never `/img/cards`, because the page is inside a folder with the name of the repo.
+
 ### The Google Sheet
 
 The steps to create, fix, check and change the sheet are in [environment/spreadsheet](environment/spreadsheet/README.md).
@@ -244,7 +254,7 @@ tip: async () => {
 },
 ```
 
-Then test it in `2-MANUAL/26-application`.
+Then test it in `2-MANUAL/26-application.ts`.
 
 ### Before you finish
 

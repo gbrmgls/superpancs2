@@ -1,72 +1,25 @@
 import { JSDOM } from "jsdom";
 import { spawn } from "node:child_process";
 import fs from "node:fs";
-import type { MODEL } from "../../1-MODEL/index.ts";
+import type { MODEL } from "../1-MODEL/index.ts";
 
-const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
-  layer: MODEL["APPLICATION"]["web"],
-  {
-    PROCEDURE,
-    INSTRUMENT,
-    COMPONENT,
-    SYSTEM,
-    OPERATION,
-  }: {
-    PROCEDURE: MODEL["PROCEDURE"];
-    INSTRUMENT: MODEL["INSTRUMENT"];
-    COMPONENT: MODEL["COMPONENT"];
-    SYSTEM: MODEL["SYSTEM"];
-    OPERATION: MODEL["OPERATION"];
-  },
-) => {
-  const waitTime = 4000;
-  const folder = "./environment/assets";
-  const html = fs.readFileSync("./8-APPLICATION/81-web/dev/index.html", "utf8");
-  const pageOptions = {
-    url: "http://localhost",
-    beforeParse: (window: any) => {
-      window.matchMedia = () => ({ matches: true });
-      window.Element.prototype.animate = () => ({
-        finished: Promise.resolve(),
-        cancel: () => undefined,
-      });
-    },
-  };
-  const touchOptions = {
-    ...pageOptions,
-    beforeParse: (window: any) => {
-      pageOptions.beforeParse(window);
-      window.matchMedia = () => ({ matches: false });
-    },
-  };
-  const round: MODEL["Data"]["Round"] = {
-    attributeId: "protein",
-    chooser: "player",
-    playerCard: "1",
-    rivalCard: "2",
-    winner: "player",
-    super: false,
-    wonCards: ["1", "2"],
-  };
-  const match: MODEL["Data"]["Match"] = {
-    id: "m1",
-    mode: "quick",
-    rivalId: "seu-ze",
-    seed: "seed",
-    turn: "player",
-    playerCards: ["3", "4", "1", "2"],
-    rivalCards: ["5"],
-    basket: [],
-    rounds: [round],
-  };
-  const [strongCard, ...weakerCards] = COMPONENT.asset
-    .getCard()
-    .filter(({ type }) => type == "common")
-    .sort((first, second) => second.values.protein - first.values.protein);
-  const weakCard = weakerCards[weakerCards.length - 1];
-
-  return {
+const APPLICATION: MODEL["MANUAL"]["APPLICATION"] = {
+  web: (layer, { PROCEDURE, INSTRUMENT, COMPONENT, SYSTEM, OPERATION }) => ({
     execute: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document } = new JSDOM(html, pageOptions).window;
       const error = document.getElementById("error") as HTMLElement;
 
@@ -133,6 +86,28 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       return { restartAnimation: element.className == "score changed" };
     },
     isTouch: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
+      const touchOptions = {
+        ...pageOptions,
+        beforeParse: (window: any) => {
+          pageOptions.beforeParse(window);
+          window.matchMedia = () => ({ matches: false });
+        },
+      };
+
       return {
         recognizeTouch: layer.isTouch(
           new JSDOM(html, touchOptions).window.document,
@@ -143,6 +118,20 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     isSideBySide: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document } = new JSDOM(html, pageOptions).window;
       const rivalSlot = document.getElementById("rival-slot") as HTMLElement;
       const playerSlot = document.getElementById("player-slot") as HTMLElement;
@@ -160,6 +149,20 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     showScreen: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document } = new JSDOM(html, pageOptions).window;
 
       try {
@@ -190,6 +193,20 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       }
     },
     renderCard: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document } = new JSDOM(html, pageOptions).window;
       const [superCard] = COMPONENT.asset.getCard(["24"]);
       const [pancCard] = COMPONENT.asset
@@ -226,6 +243,20 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     renderFan: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document } = new JSDOM(html, pageOptions).window;
 
       layer.renderFan(document, "home-fan", ["1"]);
@@ -239,6 +270,25 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     renderTableCard: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
+      const [strongCard, ...weakerCards] = COMPONENT.asset
+        .getCard()
+        .filter(({ type }) => type == "common")
+        .sort((first, second) => second.values.protein - first.values.protein);
+      const weakCard = weakerCards[weakerCards.length - 1];
       const { document } = new JSDOM(html, pageOptions).window;
 
       const playerElement = layer.renderTableCard(
@@ -260,6 +310,20 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     renderPile: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document } = new JSDOM(html, pageOptions).window;
 
       const pile = layer.renderPile(document, "player", 16);
@@ -287,6 +351,40 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     renderScoreboard: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
+      const round: MODEL["Data"]["Round"] = {
+        attributeId: "protein",
+        chooser: "player",
+        playerCard: "1",
+        rivalCard: "2",
+        winner: "player",
+        super: false,
+        wonCards: ["1", "2"],
+      };
+      const match: MODEL["Data"]["Match"] = {
+        id: "m1",
+        mode: "quick",
+        rivalId: "seu-ze",
+        seed: "seed",
+        turn: "player",
+        playerCards: ["3", "4", "1", "2"],
+        rivalCards: ["5"],
+        basket: [],
+        rounds: [round],
+      };
       const { document } = new JSDOM(html, pageOptions).window;
       const roundNumber = document.getElementById("round-number");
 
@@ -312,6 +410,40 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     renderTable: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
+      const round: MODEL["Data"]["Round"] = {
+        attributeId: "protein",
+        chooser: "player",
+        playerCard: "1",
+        rivalCard: "2",
+        winner: "player",
+        super: false,
+        wonCards: ["1", "2"],
+      };
+      const match: MODEL["Data"]["Match"] = {
+        id: "m1",
+        mode: "quick",
+        rivalId: "seu-ze",
+        seed: "seed",
+        turn: "player",
+        playerCards: ["3", "4", "1", "2"],
+        rivalCards: ["5"],
+        basket: [],
+        rounds: [round],
+      };
       const { document } = new JSDOM(html, pageOptions).window;
 
       await layer.renderTable(document, {
@@ -339,6 +471,47 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     renderTurn: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
+      const touchOptions = {
+        ...pageOptions,
+        beforeParse: (window: any) => {
+          pageOptions.beforeParse(window);
+          window.matchMedia = () => ({ matches: false });
+        },
+      };
+      const round: MODEL["Data"]["Round"] = {
+        attributeId: "protein",
+        chooser: "player",
+        playerCard: "1",
+        rivalCard: "2",
+        winner: "player",
+        super: false,
+        wonCards: ["1", "2"],
+      };
+      const match: MODEL["Data"]["Match"] = {
+        id: "m1",
+        mode: "quick",
+        rivalId: "seu-ze",
+        seed: "seed",
+        turn: "player",
+        playerCards: ["3", "4", "1", "2"],
+        rivalCards: ["5"],
+        basket: [],
+        rounds: [round],
+      };
       const { document } = new JSDOM(html, pageOptions).window;
       const touchDocument = new JSDOM(html, touchOptions).window.document;
 
@@ -368,6 +541,20 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     getPosition: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document } = new JSDOM(html, pageOptions).window;
       const board = document.getElementById("board") as HTMLElement;
       const slot = document.getElementById("player-slot") as HTMLElement;
@@ -401,6 +588,24 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     moveCard: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
+      const [strongCard] = COMPONENT.asset
+        .getCard()
+        .filter(({ type }) => type == "common")
+        .sort((first, second) => second.values.protein - first.values.protein);
       const { document } = new JSDOM(html, pageOptions).window;
       const card = layer.renderTableCard(document, strongCard, "player");
 
@@ -428,6 +633,40 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     dealRound: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
+      const round: MODEL["Data"]["Round"] = {
+        attributeId: "protein",
+        chooser: "player",
+        playerCard: "1",
+        rivalCard: "2",
+        winner: "player",
+        super: false,
+        wonCards: ["1", "2"],
+      };
+      const match: MODEL["Data"]["Match"] = {
+        id: "m1",
+        mode: "quick",
+        rivalId: "seu-ze",
+        seed: "seed",
+        turn: "player",
+        playerCards: ["3", "4", "1", "2"],
+        rivalCards: ["5"],
+        basket: [],
+        rounds: [round],
+      };
       const { document, AbortController } = new JSDOM(html, pageOptions).window;
       const leaving = new AbortController();
 
@@ -459,6 +698,40 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     chooseAttribute: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
+      const round: MODEL["Data"]["Round"] = {
+        attributeId: "protein",
+        chooser: "player",
+        playerCard: "1",
+        rivalCard: "2",
+        winner: "player",
+        super: false,
+        wonCards: ["1", "2"],
+      };
+      const match: MODEL["Data"]["Match"] = {
+        id: "m1",
+        mode: "quick",
+        rivalId: "seu-ze",
+        seed: "seed",
+        turn: "player",
+        playerCards: ["3", "4", "1", "2"],
+        rivalCards: ["5"],
+        basket: [],
+        rounds: [round],
+      };
       const { document, AbortController } = new JSDOM(html, pageOptions).window;
       const playing = new AbortController();
       const leaving = new AbortController();
@@ -491,6 +764,44 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     turnRivalCard: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
+      const round: MODEL["Data"]["Round"] = {
+        attributeId: "protein",
+        chooser: "player",
+        playerCard: "1",
+        rivalCard: "2",
+        winner: "player",
+        super: false,
+        wonCards: ["1", "2"],
+      };
+      const match: MODEL["Data"]["Match"] = {
+        id: "m1",
+        mode: "quick",
+        rivalId: "seu-ze",
+        seed: "seed",
+        turn: "player",
+        playerCards: ["3", "4", "1", "2"],
+        rivalCards: ["5"],
+        basket: [],
+        rounds: [round],
+      };
+      const [strongCard] = COMPONENT.asset
+        .getCard()
+        .filter(({ type }) => type == "common")
+        .sort((first, second) => second.values.protein - first.values.protein);
       const { document, AbortController } = new JSDOM(html, pageOptions).window;
       const { signal } = new AbortController();
       const startedMatch = {
@@ -533,6 +844,24 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     enterSuper: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
+      const [strongCard] = COMPONENT.asset
+        .getCard()
+        .filter(({ type }) => type == "common")
+        .sort((first, second) => second.values.protein - first.values.protein);
       const { document, AbortController } = new JSDOM(html, pageOptions).window;
       const leaving = new AbortController();
       const card = layer.renderTableCard(document, strongCard, "player");
@@ -565,6 +894,45 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     renderReveal: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
+      const round: MODEL["Data"]["Round"] = {
+        attributeId: "protein",
+        chooser: "player",
+        playerCard: "1",
+        rivalCard: "2",
+        winner: "player",
+        super: false,
+        wonCards: ["1", "2"],
+      };
+      const match: MODEL["Data"]["Match"] = {
+        id: "m1",
+        mode: "quick",
+        rivalId: "seu-ze",
+        seed: "seed",
+        turn: "player",
+        playerCards: ["3", "4", "1", "2"],
+        rivalCards: ["5"],
+        basket: [],
+        rounds: [round],
+      };
+      const [strongCard, ...weakerCards] = COMPONENT.asset
+        .getCard()
+        .filter(({ type }) => type == "common")
+        .sort((first, second) => second.values.protein - first.values.protein);
+      const weakCard = weakerCards[weakerCards.length - 1];
       const { document, AbortController } = new JSDOM(html, pageOptions).window;
       const { signal } = new AbortController();
       const startedMatch = {
@@ -620,6 +988,20 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     arrangeReveal: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document } = new JSDOM(html, pageOptions).window;
       const playerSlot = document.getElementById("player-slot") as HTMLElement;
       const rivalSlot = document.getElementById("rival-slot") as HTMLElement;
@@ -637,6 +1019,24 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     arrangeTable: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
+      const [strongCard] = COMPONENT.asset
+        .getCard()
+        .filter(({ type }) => type == "common")
+        .sort((first, second) => second.values.protein - first.values.protein);
       const { document } = new JSDOM(html, pageOptions).window;
       const card = layer.renderTableCard(document, strongCard, "player");
 
@@ -654,6 +1054,45 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     collectRound: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
+      const round: MODEL["Data"]["Round"] = {
+        attributeId: "protein",
+        chooser: "player",
+        playerCard: "1",
+        rivalCard: "2",
+        winner: "player",
+        super: false,
+        wonCards: ["1", "2"],
+      };
+      const match: MODEL["Data"]["Match"] = {
+        id: "m1",
+        mode: "quick",
+        rivalId: "seu-ze",
+        seed: "seed",
+        turn: "player",
+        playerCards: ["3", "4", "1", "2"],
+        rivalCards: ["5"],
+        basket: [],
+        rounds: [round],
+      };
+      const [strongCard, ...weakerCards] = COMPONENT.asset
+        .getCard()
+        .filter(({ type }) => type == "common")
+        .sort((first, second) => second.values.protein - first.values.protein);
+      const weakCard = weakerCards[weakerCards.length - 1];
       const { document, AbortController } = new JSDOM(html, pageOptions).window;
       const { signal } = new AbortController();
       const startedMatch = {
@@ -697,6 +1136,20 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     renderLine: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document } = new JSDOM(html, pageOptions).window;
       const line: MODEL["Data"]["Line"] = {
         id: "l1",
@@ -725,6 +1178,20 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     hideRadio: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document } = new JSDOM(html, pageOptions).window;
 
       layer.renderLine(document, {
@@ -738,6 +1205,20 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     speak: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document, AbortController } = new JSDOM(html, pageOptions).window;
       const leaving = new AbortController();
       const originalSetting = COMPONENT.setting.getSetting();
@@ -784,6 +1265,20 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       }
     },
     answer: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document, AbortController } = new JSDOM(html, pageOptions).window;
       const leaving = new AbortController();
       const originalSetting = COMPONENT.setting.getSetting();
@@ -824,6 +1319,40 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       }
     },
     waitNext: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
+      const round: MODEL["Data"]["Round"] = {
+        attributeId: "protein",
+        chooser: "player",
+        playerCard: "1",
+        rivalCard: "2",
+        winner: "player",
+        super: false,
+        wonCards: ["1", "2"],
+      };
+      const match: MODEL["Data"]["Match"] = {
+        id: "m1",
+        mode: "quick",
+        rivalId: "seu-ze",
+        seed: "seed",
+        turn: "player",
+        playerCards: ["3", "4", "1", "2"],
+        rivalCards: ["5"],
+        basket: [],
+        rounds: [round],
+      };
       const { document, AbortController, Event } = new JSDOM(html, pageOptions)
         .window;
       const { signal } = new AbortController();
@@ -889,6 +1418,40 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       }
     },
     renderEnding: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
+      const round: MODEL["Data"]["Round"] = {
+        attributeId: "protein",
+        chooser: "player",
+        playerCard: "1",
+        rivalCard: "2",
+        winner: "player",
+        super: false,
+        wonCards: ["1", "2"],
+      };
+      const match: MODEL["Data"]["Match"] = {
+        id: "m1",
+        mode: "quick",
+        rivalId: "seu-ze",
+        seed: "seed",
+        turn: "player",
+        playerCards: ["3", "4", "1", "2"],
+        rivalCards: ["5"],
+        basket: [],
+        rounds: [round],
+      };
       const { document } = new JSDOM(html, pageOptions).window;
       const originalSetting = COMPONENT.setting.getSetting();
       const originalLines = INSTRUMENT.memory.getMemory("pickedLines");
@@ -935,6 +1498,46 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       }
     },
     playMatch: async () => {
+      const waitTime = 4000;
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
+      const round: MODEL["Data"]["Round"] = {
+        attributeId: "protein",
+        chooser: "player",
+        playerCard: "1",
+        rivalCard: "2",
+        winner: "player",
+        super: false,
+        wonCards: ["1", "2"],
+      };
+      const match: MODEL["Data"]["Match"] = {
+        id: "m1",
+        mode: "quick",
+        rivalId: "seu-ze",
+        seed: "seed",
+        turn: "player",
+        playerCards: ["3", "4", "1", "2"],
+        rivalCards: ["5"],
+        basket: [],
+        rounds: [round],
+      };
+      const [strongCard, ...weakerCards] = COMPONENT.asset
+        .getCard()
+        .filter(({ type }) => type == "common")
+        .sort((first, second) => second.values.protein - first.values.protein);
+      const weakCard = weakerCards[weakerCards.length - 1];
       const { document, AbortController } = new JSDOM(html, pageOptions).window;
       const { signal } = new AbortController();
       const leaving = new AbortController();
@@ -1012,6 +1615,21 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       }
     },
     openMatch: async () => {
+      const waitTime = 4000;
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document, AbortController } = new JSDOM(html, pageOptions).window;
       const leaving = new AbortController();
       const originalSetting = COMPONENT.setting.getSetting();
@@ -1044,6 +1662,31 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       }
     },
     getZoomPosition: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
+      const touchOptions = {
+        ...pageOptions,
+        beforeParse: (window: any) => {
+          pageOptions.beforeParse(window);
+          window.matchMedia = () => ({ matches: false });
+        },
+      };
+      const [strongCard] = COMPONENT.asset
+        .getCard()
+        .filter(({ type }) => type == "common")
+        .sort((first, second) => second.values.protein - first.values.protein);
       const { document } = new JSDOM(html, touchOptions).window;
       const zoom = document.getElementById("zoom") as HTMLElement;
       const zoomCard = document.getElementById("zoom-card") as HTMLElement;
@@ -1069,6 +1712,47 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     openZoom: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
+      const touchOptions = {
+        ...pageOptions,
+        beforeParse: (window: any) => {
+          pageOptions.beforeParse(window);
+          window.matchMedia = () => ({ matches: false });
+        },
+      };
+      const round: MODEL["Data"]["Round"] = {
+        attributeId: "protein",
+        chooser: "player",
+        playerCard: "1",
+        rivalCard: "2",
+        winner: "player",
+        super: false,
+        wonCards: ["1", "2"],
+      };
+      const match: MODEL["Data"]["Match"] = {
+        id: "m1",
+        mode: "quick",
+        rivalId: "seu-ze",
+        seed: "seed",
+        turn: "player",
+        playerCards: ["3", "4", "1", "2"],
+        rivalCards: ["5"],
+        basket: [],
+        rounds: [round],
+      };
       const { document, AbortController } = new JSDOM(html, touchOptions)
         .window;
       const leaving = new AbortController();
@@ -1109,6 +1793,27 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     closeZoom: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
+      const touchOptions = {
+        ...pageOptions,
+        beforeParse: (window: any) => {
+          pageOptions.beforeParse(window);
+          window.matchMedia = () => ({ matches: false });
+        },
+      };
       const { document } = new JSDOM(html, touchOptions).window;
       const zoom = document.getElementById("zoom") as HTMLElement;
 
@@ -1122,6 +1827,20 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     renderSetting: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document } = new JSDOM(html, pageOptions).window;
       const setting = {
         ...COMPONENT.setting.getSetting(),
@@ -1165,6 +1884,20 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     changeSetting: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document } = new JSDOM(html, pageOptions).window;
       const originalSetting = COMPONENT.setting.getSetting();
 
@@ -1188,6 +1921,20 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       }
     },
     openSoundPanel: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document } = new JSDOM(html, pageOptions).window;
       const button = document.querySelector(".sound-button") as HTMLElement;
 
@@ -1200,6 +1947,20 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     closeSoundPanel: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document } = new JSDOM(html, pageOptions).window;
       const button = document.querySelector(".sound-button") as HTMLElement;
       const panel = layer.openSoundPanel(document, button);
@@ -1211,6 +1972,20 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     renderAlbumCount: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document } = new JSDOM(html, pageOptions).window;
       const originalPlayer = COMPONENT.player.getPlayer();
 
@@ -1237,6 +2012,40 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       }
     },
     renderHome: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
+      const round: MODEL["Data"]["Round"] = {
+        attributeId: "protein",
+        chooser: "player",
+        playerCard: "1",
+        rivalCard: "2",
+        winner: "player",
+        super: false,
+        wonCards: ["1", "2"],
+      };
+      const match: MODEL["Data"]["Match"] = {
+        id: "m1",
+        mode: "quick",
+        rivalId: "seu-ze",
+        seed: "seed",
+        turn: "player",
+        playerCards: ["3", "4", "1", "2"],
+        rivalCards: ["5"],
+        basket: [],
+        rounds: [round],
+      };
       const { document } = new JSDOM(html, pageOptions).window;
       const originalSetting = COMPONENT.setting.getSetting();
       const originalPlayer = COMPONENT.player.getPlayer();
@@ -1292,6 +2101,20 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       }
     },
     renderAlbum: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document } = new JSDOM(html, pageOptions).window;
       const originalPlayer = COMPONENT.player.getPlayer();
       const originalAlbums = COMPONENT.album.getAlbum();
@@ -1344,6 +2167,20 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       }
     },
     renderSticker: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document } = new JSDOM(html, pageOptions).window;
       const cards = COMPONENT.asset.getCard(["1", "2", "3", "24"]);
       const albums = [{ id: "0a1b2c3d", cards: ["1", "2", "3", "24"] }];
@@ -1376,6 +2213,20 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     syncAlbum: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document } = new JSDOM(html, pageOptions).window;
       const originalPlayer = COMPONENT.player.getPlayer();
       const originalAlbums = COMPONENT.album.getAlbum();
@@ -1409,6 +2260,20 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       }
     },
     openSignUp: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document } = new JSDOM(html, pageOptions).window;
       const originalSetting = COMPONENT.setting.getSetting();
       const originalPlayer = COMPONENT.player.getPlayer();
@@ -1450,6 +2315,21 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       }
     },
     enter: async () => {
+      const waitTime = 4000;
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document } = new JSDOM(html, pageOptions).window;
       const originalPlayer = COMPONENT.player.getPlayer();
       const originalAlbums = COMPONENT.album.getAlbum();
@@ -1501,6 +2381,20 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       }
     },
     renderImages: async () => {
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
       const { document } = new JSDOM(html, pageOptions).window;
       const [card] = COMPONENT.asset.getCard(["23"]);
       const [rival] = COMPONENT.asset.getRival(["dona-cida"]);
@@ -1519,6 +2413,48 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     listen: async () => {
+      const waitTime = 4000;
+      const html = fs.readFileSync(
+        "./8-APPLICATION/81-web/dev/index.html",
+        "utf8",
+      );
+      const pageOptions = {
+        url: "http://localhost",
+        beforeParse: (window: any) => {
+          window.matchMedia = () => ({ matches: true });
+          window.Element.prototype.animate = () => ({
+            finished: Promise.resolve(),
+            cancel: () => undefined,
+          });
+        },
+      };
+      const touchOptions = {
+        ...pageOptions,
+        beforeParse: (window: any) => {
+          pageOptions.beforeParse(window);
+          window.matchMedia = () => ({ matches: false });
+        },
+      };
+      const round: MODEL["Data"]["Round"] = {
+        attributeId: "protein",
+        chooser: "player",
+        playerCard: "1",
+        rivalCard: "2",
+        winner: "player",
+        super: false,
+        wonCards: ["1", "2"],
+      };
+      const match: MODEL["Data"]["Match"] = {
+        id: "m1",
+        mode: "quick",
+        rivalId: "seu-ze",
+        seed: "seed",
+        turn: "player",
+        playerCards: ["3", "4", "1", "2"],
+        rivalCards: ["5"],
+        basket: [],
+        rounds: [round],
+      };
       const { document, Event, KeyboardEvent } = new JSDOM(html, touchOptions)
         .window;
       const originalStorage = (globalThis as any).localStorage;
@@ -1739,6 +2675,7 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       }
     },
     getAsset: async () => {
+      const folder = "./environment/assets";
       const { attributes, cards, rivals, lines, sounds } =
         layer.getAsset(folder);
       const images = [...cards, ...rivals]
@@ -1767,6 +2704,7 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
       };
     },
     run: async () => {
+      const folder = "./environment/assets";
       const startTimeout = 15000;
       const port = 18000 + Math.floor(Math.random() * 1000);
       const page = `http://localhost:${port}`;
@@ -1809,7 +2747,7 @@ const web: MODEL["MANUAL"]["APPLICATION"]["web"] = (
         program.kill();
       }
     },
-  };
+  }),
 };
 
-export default web;
+export default APPLICATION;
