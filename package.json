@@ -1,0 +1,18 @@
+{
+  "name": "superpancs",
+  "version": "1.0.0",
+  "description": "Jogo de cartas sobre PANCs, nutrição e esporte",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "81:test": "node ./8-APPLICATION/index.ts -mode test -assets ./environment/assets",
+    "81:dev": "node ./8-APPLICATION/index.ts -mode dev -assets ./environment/assets",
+    "81:build": "node ./8-APPLICATION/index.ts -mode build -assets ./environment/assets -spreadsheet https://script.google.com/macros/s/AKfycbxDWNgtiwahfueAVSS1i1IrnVLUFQswzjSJ6domGdNSK54YlAROBggJbRzR_ipAIyoa/exec"
+  },
+  "devDependencies": {
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "jsdom": "^30.1.1"
+  }
+}

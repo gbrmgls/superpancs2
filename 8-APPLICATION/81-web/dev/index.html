@@ -1,0 +1,1020 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>SuperPANCs</title>
+    <meta
+      name="description"
+      content="Jogo de cartas no estilo Super Trunfo sobre PANCs, nutrição e esporte. Projeto +Rio em Movimento."
+    />
+    <meta name="theme-color" content="#D93A2B" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A5%AC%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Permanent+Marker&family=Rubik:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <p id="error" class="error" role="alert" hidden></p>
+
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="icon-protein" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M1 9.5h2.2v5H1zM4 7h3.4v10H4zM8.2 10.8h7.6v2.4H8.2zM16.6 7H20v10h-3.4zM20.8 9.5H23v5h-2.2z"
+        />
+      </symbol>
+      <symbol id="icon-carbohydrate" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M14 1 4 14h6.5L9 23l11-14h-6.6z" />
+      </symbol>
+      <symbol id="icon-fiber" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M21 3C10 3 4 9 4 17c0 1 .1 2 .4 3l-1.8 1.8 1.4 1.4L5.8 21.4c1 .4 2.1.6 3.2.6 8 0 12-7 12-19ZM8 17.6c2-4.4 5-7.6 9-9.6-3.4 2.6-6 5.8-7.6 10.2z"
+        />
+      </symbol>
+      <symbol id="icon-calories" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M12.5 1c.6 3.6 6.5 6.4 6.5 13a7 7 0 0 1-14 0c0-3.4 2-5.6 3.6-7 .1 2.2 1 3.6 2.4 4.2-.3-3.8-.2-7.2 1.5-10.2Zm-.5 13c-1.4 1.2-2.4 2.4-2.4 4a2.4 2.4 0 0 0 4.8 0c0-1.4-.8-2.6-2.4-4Z"
+        />
+      </symbol>
+      <symbol id="icon-super" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="m12 1 3.3 7 7.7.8-5.8 5.2 1.7 7.6L12 17.7l-6.9 3.9 1.7-7.6L1 8.8 8.7 8z"
+        />
+      </symbol>
+      <symbol id="icon-basket" viewBox="0 0 40 32">
+        <path
+          d="M9 14C9 5 31 5 31 14"
+          fill="none"
+          stroke="#6E4022"
+          stroke-width="3.4"
+          stroke-linecap="round"
+        />
+        <path
+          d="M3 13h34l-4 17H7z"
+          fill="#C8924F"
+          stroke="#1A1A1A"
+          stroke-width="2.4"
+          stroke-linejoin="round"
+        />
+        <path
+          d="M6.5 19h27M8 25h24M13 13l1.5 17M20 13v17M27 13l-1.5 17"
+          stroke="#6E4022"
+          stroke-width="1.6"
+        />
+      </symbol>
+    </svg>
+
+    <button
+      class="icon-button sound-button floating-sound"
+      type="button"
+      aria-pressed="true"
+      aria-haspopup="dialog"
+      aria-expanded="false"
+      aria-controls="sound-panel"
+      aria-label="Som"
+      title="Som"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path class="filled" d="M4 9v6h4l5 4V5L8 9z" />
+        <path
+          class="waves"
+          d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"
+        />
+        <path class="strike" d="M16 9l6 6M22 9l-6 6" />
+      </svg>
+    </button>
+
+    <div
+      id="sound-panel"
+      class="sound-panel"
+      role="dialog"
+      aria-label="Som"
+      hidden
+    >
+      <div class="sound-switches">
+        <button
+          id="toggle-effects"
+          class="sound-switch"
+          type="button"
+          aria-pressed="true"
+          aria-label="Efeitos sonoros"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path class="filled" d="M4 9v6h4l5 4V5L8 9z" />
+            <path
+              class="waves"
+              d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"
+            />
+            <path class="strike" d="M16 9l6 6M22 9l-6 6" />
+          </svg>
+          <span>Efeitos</span>
+        </button>
+        <button
+          id="toggle-voices"
+          class="sound-switch"
+          type="button"
+          aria-pressed="true"
+          aria-label="Vozes do narrador, do comentarista e do rival"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path class="filled" d="M4 4h16v11H10l-5 4v-4H4z" />
+            <path class="waves" d="M8 9.5h8M8 12h5" stroke="#fff" />
+            <path class="strike" d="M3 21L21 3" />
+          </svg>
+          <span>Vozes</span>
+        </button>
+      </div>
+      <div class="volume-row">
+        <span class="volume-name">Música</span>
+        <div
+          class="volume-levels"
+          data-level="musicLevel"
+          role="radiogroup"
+          aria-label="Volume da música"
+        ></div>
+      </div>
+      <div class="volume-row">
+        <span class="volume-name">Vozes e efeitos</span>
+        <div
+          class="volume-levels"
+          data-level="soundLevel"
+          role="radiogroup"
+          aria-label="Volume das vozes e dos efeitos"
+        ></div>
+      </div>
+    </div>
+
+    <main id="showcase" class="screen fair-screen showcase-screen">
+      <div class="awning" aria-hidden="true"></div>
+      <section class="showcase-display" aria-label="SuperPANCs">
+        <h1 class="game-title showcase-title">SuperPANCs</h1>
+        <p class="slogan showcase-slogan">a feira mais disputada do Rio</p>
+
+        <div
+          id="showcase-fan"
+          class="fan showcase-fan"
+          aria-hidden="true"
+        ></div>
+        <button id="enter" class="showcase-invite" type="button">
+          Toque na tela para jogar
+        </button>
+      </section>
+      <img
+        class="fair-mascot fair-mascot-1"
+        data-card-id="23"
+        data-image="mascot"
+        alt=""
+      />
+      <img
+        class="fair-mascot fair-mascot-2"
+        data-card-id="30"
+        data-image="mascot"
+        alt=""
+      />
+      <img
+        class="fair-mascot fair-mascot-3"
+        data-card-id="22"
+        data-image="mascot"
+        alt=""
+      />
+      <img
+        class="fair-mascot fair-mascot-4"
+        data-card-id="12"
+        data-image="mascot"
+        alt=""
+      />
+      <div class="counter" aria-hidden="true"></div>
+    </main>
+
+    <main id="sign-up" class="screen fair-screen" hidden>
+      <div class="awning" aria-hidden="true"></div>
+      <div class="sign-up">
+        <div class="sign-up-display">
+          <img
+            class="sign-up-mascot sign-up-mascot-left"
+            data-card-id="25"
+            data-image="mascot"
+            alt=""
+          />
+          <img
+            class="sign-up-logo"
+            data-card-id="1"
+            data-image="back"
+            alt="+Rio em Movimento — PANCs, nutrição e esporte"
+          />
+          <img
+            class="sign-up-mascot sign-up-mascot-right"
+            data-card-id="28"
+            data-image="mascot"
+            alt=""
+          />
+        </div>
+        <form id="sign-up-form" class="sign sign-up-panel" novalidate>
+          <h1>Boas-vindas à feira!</h1>
+
+          <label class="field">
+            <span>Nome</span>
+            <input
+              id="name-field"
+              name="name"
+              type="text"
+              maxlength="30"
+              autocomplete="given-name"
+              placeholder="Como quer aparecer no placar"
+            />
+          </label>
+          <label class="field">
+            <span>E-mail</span>
+            <input
+              id="email-field"
+              name="email"
+              type="email"
+              maxlength="120"
+              autocomplete="email"
+              inputmode="email"
+              placeholder="seu@email.com"
+            />
+          </label>
+
+          <label class="consent">
+            <input id="consent-field" name="consent" type="checkbox" />
+            <span
+              >Aceito que o projeto guarde meu nome e e-mail para me enviar
+              comunicações, segundo a LGPD.</span
+            >
+          </label>
+
+          <p id="sign-up-error" class="sign-up-error" role="alert" hidden></p>
+
+          <div class="sign-up-actions">
+            <button class="button" type="submit">Continuar</button>
+            <button
+              id="skip-sign-up"
+              class="button secondary-button"
+              type="button"
+            >
+              Pular
+            </button>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <main id="home" class="screen fair-screen home-screen" hidden>
+      <div class="awning" aria-hidden="true"></div>
+      <div class="home">
+        <section class="display" aria-label="SuperPANCs">
+          <h1 class="game-title">Super<br />PANCs</h1>
+          <p class="slogan">a feira mais disputada do Rio</p>
+
+          <div id="home-fan" class="fan" aria-hidden="true"></div>
+          <img
+            class="home-mascot mascot-left"
+            data-card-id="10"
+            data-image="mascot"
+            alt=""
+          />
+          <img
+            class="home-mascot mascot-right"
+            data-card-id="29"
+            data-image="mascot"
+            alt=""
+          />
+        </section>
+
+        <section class="sign home-panel">
+          <fieldset class="option-group">
+            <legend>Escolha seu rival</legend>
+            <div class="options">
+              <label class="option">
+                <input type="radio" name="rival" value="seu-ze" checked />
+                <span class="option-content">
+                  <span class="face-picture"
+                    ><img data-rival-id="seu-ze" data-image="neutral" alt=""
+                  /></span>
+                  <span class="level">Fácil</span>
+                  <strong>Seu Zé</strong>
+                  <span>Malandro, joga no improviso.</span>
+                </span>
+              </label>
+              <label class="option">
+                <input type="radio" name="rival" value="dona-cida" />
+                <span class="option-content">
+                  <span class="face-picture"
+                    ><img data-rival-id="dona-cida" data-image="neutral" alt=""
+                  /></span>
+                  <span class="level">Difícil</span>
+                  <strong>Dona Cida</strong>
+                  <span>30 anos de feira.</span>
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="option-group">
+            <legend>Modo de jogo</legend>
+            <div class="options">
+              <label class="option">
+                <input type="radio" name="mode" value="quick" checked />
+                <span class="option-content">
+                  <strong>Rápido</strong>
+                  <span
+                    >20 rodadas · cerca de 6 min. Vence quem tiver mais
+                    cartas.</span
+                  >
+                </span>
+              </label>
+              <label class="option">
+                <input type="radio" name="mode" value="classic" />
+                <span class="option-content">
+                  <strong>Clássico</strong>
+                  <span
+                    >Até alguém levar todas as cartas · pode passar de 20
+                    min.</span
+                  >
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          <button id="play" class="button play-button" type="button">
+            Jogar!</button
+          ><button
+            id="continue-match"
+            class="button secondary-button"
+            type="button"
+            hidden
+          >
+            Continuar partida
+          </button>
+
+          <div class="links">
+            <button id="open-album" class="link-button" type="button">
+              Álbum · <span id="home-album-count">0/32</span>
+            </button>
+            <button id="sign-out" class="link-button" type="button" hidden>
+              Sair da conta
+            </button>
+            <details class="rules">
+              <summary>Como jogar</summary>
+              <ul>
+                <li>
+                  As 32 cartas são divididas: 16 para você e 16 para o rival.
+                </li>
+                <li>
+                  Quem tem a vez escolhe um atributo da sua carta. Ganha o maior
+                  valor, e o vencedor leva as duas cartas e escolhe na próxima
+                  rodada.
+                </li>
+                <li>
+                  <strong>Super PANC:</strong> a Ora-pro-nóbis é a carta
+                  especial e vence qualquer hortaliça comum. Contra outra PANC,
+                  vale o atributo.
+                </li>
+                <li>
+                  <strong>Empate:</strong> as cartas vão para a cesta do meio, e
+                  quem vencer a próxima rodada leva tudo.
+                </li>
+              </ul>
+            </details>
+          </div>
+        </section>
+      </div>
+      <div class="counter" aria-hidden="true"></div>
+    </main>
+
+    <main id="match" class="screen match-screen" hidden>
+      <div class="awning" aria-hidden="true"></div>
+      <header class="header">
+        <div class="scoreboard" id="scoreboard" aria-label="Placar">
+          <span class="team player-team"
+            ><span id="player-name">Você</span
+            ><span class="turn-tag" aria-hidden="true"
+              ><span
+                ><svg class="ball" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="10.5"
+                    fill="#fff"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                  <path
+                    d="M12 1.5c-2 3.5-2 7 0 10.5s7 4.5 10 2M12 12c-3.5 0-7 2-9 5.5M12 12c2-3.4 5.5-5.6 9.5-5.5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  /></svg
+                >Sua vez</span
+              ></span
+            ></span
+          >
+          <b class="score"><span id="player-score">16</span></b>
+          <span class="round-number"
+            ><span
+              ><b id="round-number">1/20</b><small>Rodada</small></span
+            ></span
+          >
+          <b class="score"><span id="rival-score">16</span></b>
+          <span class="team rival-team"
+            ><span id="rival-name">Seu Zé</span
+            ><span class="turn-tag" aria-hidden="true"
+              ><span
+                ><svg class="ball" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="10.5"
+                    fill="#fff"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                  <path
+                    d="M12 1.5c-2 3.5-2 7 0 10.5s7 4.5 10 2M12 12c-3.5 0-7 2-9 5.5M12 12c2-3.4 5.5-5.6 9.5-5.5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  /></svg
+                ><span id="rival-turn">Vez dele</span></span
+              ></span
+            ></span
+          >
+        </div>
+        <div class="controls">
+          <button
+            class="icon-button sound-button"
+            type="button"
+            aria-pressed="true"
+            aria-haspopup="dialog"
+            aria-expanded="false"
+            aria-controls="sound-panel"
+            aria-label="Som"
+            title="Som"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path class="filled" d="M4 9v6h4l5 4V5L8 9z" />
+              <path
+                class="waves"
+                d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"
+              />
+              <path class="strike" d="M16 9l6 6M22 9l-6 6" />
+            </svg>
+          </button>
+          <button
+            id="toggle-autoplay"
+            class="icon-button"
+            type="button"
+            aria-pressed="true"
+            aria-label="Avançar sozinho"
+            title="Avançar sozinho"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path class="filled" d="M3 6l8 6-8 6zM12 6l8 6-8 6z" />
+              <path class="strike" d="M3 21L21 3" />
+            </svg>
+          </button>
+          <button
+            id="leave"
+            class="icon-button leave-button"
+            type="button"
+            aria-label="Sair da partida"
+            title="Sair da partida"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 6l12 12M18 6L6 18" />
+            </svg>
+            <span class="icon-hint" aria-hidden="true"
+              >Toque de novo para sair</span
+            >
+          </button>
+        </div>
+      </header>
+
+      <div class="table">
+        <div id="board" class="board">
+          <div class="pile-area player-pile-area">
+            <div id="player-pile" class="pile">
+              <span class="pile-count">16</span>
+            </div>
+            <span class="label">sua sacola</span>
+          </div>
+          <div
+            id="player-slot"
+            class="slot player-slot"
+            aria-hidden="true"
+          ></div>
+
+          <div class="vs" aria-hidden="true">VS</div>
+          <p id="hint" class="hint silent" aria-hidden="true"></p>
+
+          <div id="rival-slot" class="slot rival-slot" aria-hidden="true"></div>
+          <div class="pile-area rival-pile-area">
+            <div id="rival-pile" class="pile">
+              <span class="pile-count">16</span>
+            </div>
+            <span class="label">banca do rival</span>
+          </div>
+
+          <div id="opponent" class="opponent">
+            <div class="portrait">
+              <img
+                id="rival-portrait"
+                data-rival-id="seu-ze"
+                data-image="neutral"
+                alt=""
+              />
+            </div>
+            <span class="name-tag"
+              ><span id="rival-tag">Seu Zé</span
+              ><small id="rival-level">Fácil</small></span
+            >
+
+            <p id="rival-balloon" class="balloon" aria-live="polite" hidden></p>
+          </div>
+
+          <div class="basket-area">
+            <div id="basket" class="basket-place"></div>
+            <div class="basket" aria-hidden="true">
+              <span id="basket-count" class="pile-count" hidden>0</span>
+            </div>
+            <span class="label">cesta do empate</span>
+          </div>
+
+          <div id="card-layer" class="card-layer"></div>
+
+          <div
+            id="super-backdrop"
+            class="super-backdrop"
+            aria-hidden="true"
+            hidden
+          >
+            <div class="super-rays"></div>
+          </div>
+          <p id="super-title" class="super-title" aria-hidden="true" hidden>
+            Super PANC!
+          </p>
+
+          <img id="mascot" class="mascot" alt="" hidden />
+
+          <section
+            id="reveal"
+            class="reveal"
+            aria-labelledby="reveal-title"
+            aria-describedby="round-detail"
+            hidden
+          >
+            <p id="reveal-title" class="round-title"></p>
+            <div class="comparison" aria-hidden="true">
+              <span class="comparison-title">
+                <img id="chooser" class="chooser" alt="" hidden />
+                <svg class="attribute-icon" viewBox="0 0 24 24">
+                  <use id="comparison-icon" href="#icon-protein"></use>
+                </svg>
+                <span id="comparison-title"></span>
+              </span>
+              <div id="rival-side" class="side">
+                <span class="who"><img alt="" /></span
+                ><span class="value"></span><span class="bar"><i></i></span>
+              </div>
+              <div id="player-side" class="side">
+                <span class="who"><img alt="" /></span
+                ><span class="value"></span><span class="bar"><i></i></span>
+              </div>
+              <span id="difference" class="difference"></span>
+            </div>
+            <p id="round-detail" class="screen-reader"></p>
+            <button id="next-round" class="next-button" type="button" hidden>
+              Próxima rodada
+            </button>
+          </section>
+
+          <div id="radio" class="radio">
+            <div class="announcer narrator" aria-hidden="true">
+              <svg viewBox="0 0 120 130">
+                <g
+                  stroke="#1A1A1A"
+                  stroke-width="3"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <g class="body">
+                    <path
+                      d="M12 132 Q16 101 44 94 L76 94 Q104 101 108 132Z"
+                      fill="#2B3A55"
+                    />
+                    <path d="M47 94 L60 117 L73 94Z" fill="#fff" />
+                    <path
+                      d="M57 101 L63 101 L65 119 L60 125 L55 119Z"
+                      fill="#D93A2B"
+                      stroke-width="2.5"
+                    />
+                    <path d="M44 95 L56 122 M76 95 L64 122" fill="none" />
+                  </g>
+                  <g class="arm">
+                    <path
+                      d="M90 108 Q104 98 103 80"
+                      fill="none"
+                      stroke-width="13"
+                    />
+                    <path
+                      d="M90 108 Q104 98 103 80"
+                      fill="none"
+                      stroke="#2B3A55"
+                      stroke-width="7"
+                    />
+                    <path
+                      d="M99 78 L99 64 Q103 60 106 64 L106 76"
+                      fill="#9BD16A"
+                      stroke-width="2.5"
+                    />
+                    <circle cx="102" cy="79" r="7" fill="#9BD16A" />
+                  </g>
+                  <g class="head">
+                    <path d="M52 82 L52 97 L68 97 L68 82Z" fill="#7FBF4D" />
+                    <g fill="#3F8E3A">
+                      <circle cx="31" cy="50" r="10" />
+                      <circle cx="89" cy="50" r="10" />
+                      <circle cx="36" cy="35" r="11" />
+                      <circle cx="84" cy="35" r="11" />
+                      <circle cx="48" cy="25" r="12" />
+                      <circle cx="72" cy="25" r="12" />
+                      <circle cx="60" cy="20" r="11" />
+                    </g>
+                    <g fill="#6DB34A" stroke="none">
+                      <circle cx="45" cy="21" r="4" />
+                      <circle cx="69" cy="20" r="4" />
+                      <circle cx="33" cy="31" r="3.5" />
+                      <circle cx="81" cy="31" r="3.5" />
+                    </g>
+                    <ellipse cx="60" cy="60" rx="29" ry="29" fill="#9BD16A" />
+                    <path
+                      d="M33 44 Q35 22 60 21 Q85 22 87 44"
+                      fill="none"
+                      stroke-width="4"
+                    />
+                    <rect
+                      x="25"
+                      y="50"
+                      width="10"
+                      height="17"
+                      rx="4"
+                      fill="#1A1A1A"
+                    />
+                    <rect
+                      x="85"
+                      y="50"
+                      width="10"
+                      height="17"
+                      rx="4"
+                      fill="#1A1A1A"
+                    />
+                    <path
+                      d="M42 46 Q49 40 56 45 M64 45 Q71 40 78 46"
+                      fill="none"
+                      stroke-width="3.5"
+                    />
+                    <ellipse cx="49" cy="55" rx="6" ry="7" fill="#fff" />
+                    <circle cx="50" cy="56" r="3" fill="#1A1A1A" />
+                    <ellipse cx="71" cy="55" rx="6" ry="7" fill="#fff" />
+                    <circle cx="72" cy="56" r="3" fill="#1A1A1A" />
+                    <path
+                      d="M60 59 Q65 66 59 68"
+                      fill="none"
+                      stroke-width="2.5"
+                    />
+                    <g class="mouth">
+                      <path d="M48 73 Q60 89 72 73Z" fill="#7A1E1E" />
+                      <path
+                        d="M54 81 Q60 85 66 81"
+                        fill="#E5484D"
+                        stroke="none"
+                      />
+                    </g>
+                    <path
+                      d="M30 64 Q31 80 42 80"
+                      fill="none"
+                      stroke-width="3"
+                    />
+                    <circle cx="44" cy="80" r="4" fill="#1A1A1A" />
+                  </g>
+                </g>
+              </svg>
+            </div>
+            <div class="announcer commentator" aria-hidden="true">
+              <svg viewBox="0 0 120 130">
+                <g
+                  stroke="#1A1A1A"
+                  stroke-width="3"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <g class="body">
+                    <path
+                      d="M12 132 Q16 101 44 95 L76 95 Q104 101 108 132Z"
+                      fill="#C68A5E"
+                    />
+                    <path
+                      d="M33 132 L36 103 Q48 112 60 112 Q72 112 84 103 L87 132Z"
+                      fill="#F6E7C8"
+                    />
+                    <path
+                      d="M35 117 H85 M34 126 H86"
+                      fill="none"
+                      stroke="#D93A2B"
+                      stroke-width="4"
+                    />
+                  </g>
+                  <g class="head">
+                    <path d="M52 84 L52 98 L68 98 L68 84Z" fill="#C68A5E" />
+                    <ellipse cx="31" cy="64" rx="6" ry="9" fill="#C68A5E" />
+                    <ellipse cx="89" cy="64" rx="6" ry="9" fill="#C68A5E" />
+                    <ellipse cx="60" cy="63" rx="28" ry="29" fill="#C68A5E" />
+                    <path
+                      d="M37 44 Q36 16 60 16 Q84 16 83 44Z"
+                      fill="#E7D2A8"
+                    />
+                    <path
+                      d="M37 38 Q60 33 83 38"
+                      fill="none"
+                      stroke="#D93A2B"
+                      stroke-width="5"
+                    />
+                    <path
+                      d="M20 46 Q60 32 100 46 Q98 53 60 48 Q22 53 20 46Z"
+                      fill="#E7D2A8"
+                    />
+                    <path
+                      d="M42 51 Q48 46 55 50 M66 48 Q73 44 79 49"
+                      fill="none"
+                      stroke-width="3.5"
+                    />
+                    <circle cx="49" cy="59" r="6" fill="#fff" />
+                    <circle cx="51" cy="60" r="3" fill="#1A1A1A" />
+                    <ellipse cx="71" cy="58" rx="7.5" ry="8.5" fill="#fff" />
+                    <circle cx="68" cy="60" r="3.5" fill="#1A1A1A" />
+                    <circle
+                      cx="40"
+                      cy="72"
+                      r="4"
+                      fill="#E5484D"
+                      stroke="none"
+                      opacity=".45"
+                    />
+                    <circle
+                      cx="80"
+                      cy="72"
+                      r="4"
+                      fill="#E5484D"
+                      stroke="none"
+                      opacity=".45"
+                    />
+                    <ellipse cx="60" cy="69" rx="7" ry="6" fill="#B5764B" />
+                    <g class="mouth">
+                      <path d="M49 80 Q60 93 71 80Z" fill="#7A1E1E" />
+                      <rect
+                        x="55"
+                        y="80"
+                        width="5"
+                        height="4.5"
+                        fill="#fff"
+                        stroke-width="1.5"
+                      />
+                    </g>
+                    <path
+                      d="M45 77 Q53 71 60 76 Q67 71 75 77 Q67 81 60 78 Q53 81 45 77Z"
+                      fill="#2B1B12"
+                      stroke-width="2.5"
+                    />
+                  </g>
+                  <g class="arm">
+                    <path
+                      d="M24 124 Q12 104 22 90"
+                      fill="none"
+                      stroke-width="12"
+                    />
+                    <path
+                      d="M24 124 Q12 104 22 90"
+                      fill="none"
+                      stroke="#C68A5E"
+                      stroke-width="7"
+                    />
+                    <path d="M8 86 Q20 64 38 80Z" fill="#E8B04A" />
+                    <path
+                      d="M12 84 L14 81 M18 84 L20 81 M24 84 L26 81 M30 83 L32 80"
+                      fill="none"
+                      stroke-width="2"
+                    />
+                    <circle cx="22" cy="90" r="6.5" fill="#C68A5E" />
+                  </g>
+                </g>
+              </svg>
+            </div>
+            <p
+              id="radio-balloon"
+              class="radio-balloon from-narrator"
+              aria-live="polite"
+              hidden
+            >
+              <b id="radio-speaker"></b><span id="radio-text"></span>
+            </p>
+            <button
+              id="toggle-radio"
+              class="radio-device"
+              type="button"
+              aria-pressed="true"
+              aria-label="Rádio da transmissão (narrador e Tião da Xepa)"
+              title="Rádio ligado"
+            >
+              <span class="radio-waves" aria-hidden="true"
+                ><i></i><i></i><i></i
+              ></span>
+              <span class="radio-notes" aria-hidden="true"
+                ><i>♪</i><i>♫</i></span
+              >
+              <svg viewBox="0 0 100 84" aria-hidden="true">
+                <path class="radio-antenna" d="M68 26L86 5" />
+                <circle class="radio-antenna-tip" cx="86" cy="5" r="4" />
+                <rect
+                  class="radio-body"
+                  x="4"
+                  y="24"
+                  width="92"
+                  height="52"
+                  rx="12"
+                />
+                <rect
+                  class="radio-stripe"
+                  x="4"
+                  y="24"
+                  width="92"
+                  height="11"
+                  rx="6"
+                />
+                <circle class="radio-light" cx="15" cy="29.5" r="3" />
+                <circle class="radio-speaker" cx="31" cy="55" r="15" />
+                <path class="radio-grille" d="M21 50h20M18.5 55h25M21 60h20" />
+                <rect
+                  class="radio-dial"
+                  x="56"
+                  y="41"
+                  width="32"
+                  height="12"
+                  rx="3"
+                />
+                <path
+                  class="radio-marks"
+                  d="M61 44v6M67 44v3M73 44v6M79 44v3M85 44v6"
+                />
+                <path class="radio-needle" d="M70 39v16" />
+                <circle class="radio-knob" cx="63" cy="65" r="5" />
+                <circle class="radio-knob" cx="81" cy="65" r="5" />
+                <path class="radio-feet" d="M16 77v5M84 77v5" />
+              </svg>
+            </button>
+          </div>
+
+          <div id="ticker" class="ticker" aria-hidden="true" hidden>
+            <span class="ticker-tag"><span>Plantão</span></span>
+            <span class="ticker-text"><span id="ticker-text"></span></span>
+          </div>
+          <p id="announcement" class="screen-reader" aria-live="polite"></p>
+        </div>
+      </div>
+    </main>
+
+    <div
+      id="zoom"
+      class="zoom"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Carta ampliada"
+      hidden
+    >
+      <div class="zoom-backdrop"></div>
+      <div id="zoom-card" class="zoom-card"></div>
+      <p id="zoom-hint" class="zoom-hint"></p>
+      <button id="close-zoom" class="button zoom-close" type="button">
+        Fechar
+      </button>
+    </div>
+
+    <main id="album" class="screen fair-screen album-screen" hidden>
+      <div class="awning" aria-hidden="true"></div>
+      <div class="album">
+        <header class="album-header">
+          <h1 class="album-title">Álbum</h1>
+          <p class="album-note" id="album-with-email">
+            <b id="album-count">0/32</b> figurinhas coladas no álbum de
+            <span id="album-email" class="album-email"></span>. Vença uma rodada
+            com uma carta para colar a figurinha dela.
+          </p>
+          <p class="album-note" id="album-without-email" hidden>
+            O álbum é guardado pelo seu e-mail.
+            <button id="album-sign-up" class="link-button" type="button">
+              Coloque seu e-mail
+            </button>
+            para colecionar as cartas que vencem rodadas, em qualquer aparelho.
+          </p>
+          <button
+            id="close-album"
+            class="button secondary-button"
+            type="button"
+          >
+            Voltar
+          </button>
+        </header>
+        <ul id="album-list" class="album-list"></ul>
+      </div>
+    </main>
+
+    <main id="ending" class="screen fair-screen" hidden>
+      <div class="awning" aria-hidden="true"></div>
+      <div id="ending-result" class="ending">
+        <section class="ending-podium">
+          <h1 id="ending-title" class="ending-title"></h1>
+          <div class="scoreboard final-scoreboard" aria-label="Placar final">
+            <span class="team player-team"
+              ><span id="ending-player-name">Você</span></span
+            >
+            <b class="score"><span id="ending-player-score">0</span></b>
+            <span class="round-number"
+              ><span><b>Fim</b><small id="ending-rounds"></small></span
+            ></span>
+            <b class="score"><span id="ending-rival-score">0</span></b>
+            <span class="team rival-team"
+              ><span id="ending-rival-name">Seu Zé</span></span
+            >
+          </div>
+          <p id="ending-text" class="ending-text"></p>
+
+          <div id="stage" class="stage">
+            <div class="ending-rays" aria-hidden="true"></div>
+            <div id="player-podium" class="podium-place player-podium">
+              <figure id="star-card" class="star-card">
+                <span class="star-tag">⭐ Craque da partida</span>
+                <div id="star-front" class="podium-card"></div>
+                <img id="star-mascot" class="podium-mascot" alt="" />
+                <figcaption id="star-text" class="screen-reader"></figcaption>
+              </figure>
+              <div class="step"><span class="step-number"></span></div>
+            </div>
+            <div id="rival-podium" class="podium-place rival-podium">
+              <div class="podium-rival">
+                <p id="ending-balloon" class="balloon podium-balloon"></p>
+                <div class="portrait"><img id="ending-portrait" alt="" /></div>
+              </div>
+              <div class="step"><span class="step-number"></span></div>
+            </div>
+          </div>
+        </section>
+
+        <aside class="ending-side">
+          <div class="ticker ending-ticker" aria-hidden="true">
+            <span class="ticker-tag"><span>Plantão</span></span>
+            <span class="ticker-text"><span id="ending-ticker"></span></span>
+          </div>
+          <div id="new-sticker" class="toast" role="status" hidden>
+            <img id="new-sticker-image" alt="" />
+            <span
+              ><b id="new-sticker-title"></b><span id="new-sticker-text"></span
+            ></span>
+          </div>
+          <div class="blackboard">
+            <h2>Súmula da feira</h2>
+            <ul>
+              <li><span>Rodadas vencidas</span><b id="summary-wins">0</b></li>
+              <li><span>Rodadas perdidas</span><b id="summary-losses">0</b></li>
+              <li><span>Empates</span><b id="summary-draws">0</b></li>
+              <li><span>Super PANC</span><b id="summary-super">0×</b></li>
+              <li><span>Maior pancada</span><b id="summary-margin">—</b></li>
+            </ul>
+          </div>
+          <div class="ending-actions">
+            <button id="rematch" class="button large-button">Revanche</button>
+            <button id="change-rival" class="button secondary-button">
+              Trocar rival
+            </button>
+            <button id="finish" class="button secondary-button">Voltar</button>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <script defer src="index.js"></script>
+  </body>
+</html>

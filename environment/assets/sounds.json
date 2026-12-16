@@ -1,0 +1,77 @@
+[
+  {
+    "id": "choose",
+    "audio": "audio/effects/choose.mp3",
+    "loopDuration": 0
+  },
+  {
+    "id": "turn",
+    "audio": "audio/effects/turn.mp3",
+    "loopDuration": 0
+  },
+  {
+    "id": "land",
+    "audio": "audio/effects/land.mp3",
+    "loopDuration": 0
+  },
+  {
+    "id": "basket",
+    "audio": "audio/effects/basket.mp3",
+    "loopDuration": 0
+  },
+  {
+    "id": "whistle",
+    "audio": "audio/effects/whistle.mp3",
+    "loopDuration": 0
+  },
+  {
+    "id": "win",
+    "audio": "audio/effects/win.mp3",
+    "loopDuration": 0
+  },
+  {
+    "id": "loss",
+    "audio": "audio/effects/loss.mp3",
+    "loopDuration": 0
+  },
+  {
+    "id": "draw",
+    "audio": "audio/effects/draw.mp3",
+    "loopDuration": 0
+  },
+  {
+    "id": "super",
+    "audio": "audio/effects/super.mp3",
+    "loopDuration": 0
+  },
+  {
+    "id": "match-win",
+    "audio": "audio/effects/match-win.mp3",
+    "loopDuration": 0
+  },
+  {
+    "id": "match-loss",
+    "audio": "audio/effects/match-loss.mp3",
+    "loopDuration": 0
+  },
+  {
+    "id": "match-draw",
+    "audio": "audio/effects/match-draw.mp3",
+    "loopDuration": 0
+  },
+  {
+    "id": "music-showcase",
+    "audio": "audio/music/menu.mp3",
+    "loopDuration": 19.2
+  },
+  {
+    "id": "music-menu",
+    "audio": "audio/music/menu.mp3",
+    "loopDuration": 19.2
+  },
+  {
+    "id": "music-match",
+    "audio": "audio/music/match.mp3",
+    "loopDuration": 19.2
+  }
+]

@@ -1,0 +1,2666 @@
+[
+  {
+    "id": "narrator.match-start.general.01",
+    "speaker": "narrator",
+    "event": "match-start",
+    "group": "general",
+    "text": "Bola rolando na feira!",
+    "audio": "audio/narrador/inicio_partida-01.mp3"
+  },
+  {
+    "id": "narrator.match-start.general.02",
+    "speaker": "narrator",
+    "event": "match-start",
+    "group": "general",
+    "text": "Começa o clássico do hortifrúti!",
+    "audio": "audio/narrador/inicio_partida-02.mp3"
+  },
+  {
+    "id": "narrator.match-start.general.03",
+    "speaker": "narrator",
+    "event": "match-start",
+    "group": "general",
+    "text": "Apita o juiz! Começou!",
+    "audio": "audio/narrador/inicio_partida-03.mp3"
+  },
+  {
+    "id": "narrator.match-start.general.04",
+    "speaker": "narrator",
+    "event": "match-start",
+    "group": "general",
+    "text": "Feira aberta, jogo valendo!",
+    "audio": "audio/narrador/inicio_partida-04.mp3"
+  },
+  {
+    "id": "narrator.match-start.general.05",
+    "speaker": "narrator",
+    "event": "match-start",
+    "group": "general",
+    "text": "Que vença a melhor folha!",
+    "audio": "audio/narrador/inicio_partida-05.mp3"
+  },
+  {
+    "id": "narrator.match-start.general.06",
+    "speaker": "narrator",
+    "event": "match-start",
+    "group": "general",
+    "text": "Cartas na mesa e coração na mão!",
+    "audio": "audio/narrador/inicio_partida-06.mp3"
+  },
+  {
+    "id": "narrator.match-start.general.07",
+    "speaker": "narrator",
+    "event": "match-start",
+    "group": "general",
+    "text": "É hoje, amigos! Começa a disputa!",
+    "audio": "audio/narrador/inicio_partida-07.mp3"
+  },
+  {
+    "id": "narrator.match-start.general.08",
+    "speaker": "narrator",
+    "event": "match-start",
+    "group": "general",
+    "text": "Abriu a barraca! Começou o jogo!",
+    "audio": "audio/narrador/inicio_partida-08.mp3"
+  },
+  {
+    "id": "narrator.match-start.general.09",
+    "speaker": "narrator",
+    "event": "match-start",
+    "group": "general",
+    "text": "Torcida a postos. Valendo!",
+    "audio": "audio/narrador/inicio_partida-09.mp3"
+  },
+  {
+    "id": "narrator.match-start.general.10",
+    "speaker": "narrator",
+    "event": "match-start",
+    "group": "general",
+    "text": "Hoje temos clima de final aqui na feira das PANCs!",
+    "audio": "audio/narrador/inicio_partida-10.mp3"
+  },
+  {
+    "id": "narrator.match-start.general.11",
+    "speaker": "narrator",
+    "event": "match-start",
+    "group": "general",
+    "text": "Segurem suas PANCs! Primeira rodada!",
+    "audio": "audio/narrador/inicio_partida-11.mp3"
+  },
+  {
+    "id": "narrator.win.protein.01",
+    "speaker": "narrator",
+    "event": "win",
+    "group": "protein",
+    "text": "Que pancada de proteína!",
+    "audio": "audio/narrador/vitoria-proteina-01.mp3"
+  },
+  {
+    "id": "narrator.win.protein.02",
+    "speaker": "narrator",
+    "event": "win",
+    "group": "protein",
+    "text": "Músculo puro! Que rodada linda!",
+    "audio": "audio/narrador/vitoria-proteina-02.mp3"
+  },
+  {
+    "id": "narrator.win.protein.03",
+    "speaker": "narrator",
+    "event": "win",
+    "group": "protein",
+    "text": "Essa foi proteína de campeão!",
+    "audio": "audio/narrador/vitoria-proteina-03.mp3"
+  },
+  {
+    "id": "narrator.win.protein.04",
+    "speaker": "narrator",
+    "event": "win",
+    "group": "protein",
+    "text": "Encheu o prato de proteína e levou pra casa!",
+    "audio": "audio/narrador/vitoria-proteina-04.mp3"
+  },
+  {
+    "id": "narrator.win.protein.05",
+    "speaker": "narrator",
+    "event": "win",
+    "group": "protein",
+    "text": "É proteína, é força total.",
+    "audio": "audio/narrador/vitoria-proteina-05.mp3"
+  },
+  {
+    "id": "narrator.win.carbohydrate.06",
+    "speaker": "narrator",
+    "event": "win",
+    "group": "carbohydrate",
+    "text": "Energia lá em cima! Carboidrato é isso!",
+    "audio": "audio/narrador/vitoria-carboidrato-06.mp3"
+  },
+  {
+    "id": "narrator.win.carbohydrate.07",
+    "speaker": "narrator",
+    "event": "win",
+    "group": "carbohydrate",
+    "text": "Carboidrato de sobra é vitória garantida!",
+    "audio": "audio/narrador/vitoria-carboidrato-07.mp3"
+  },
+  {
+    "id": "narrator.win.carbohydrate.08",
+    "speaker": "narrator",
+    "event": "win",
+    "group": "carbohydrate",
+    "text": "Carboidrato deixou um tanque cheio, você leva!",
+    "audio": "audio/narrador/vitoria-carboidrato-08.mp3"
+  },
+  {
+    "id": "narrator.win.carbohydrate.09",
+    "speaker": "narrator",
+    "event": "win",
+    "group": "carbohydrate",
+    "text": "Combustível de atleta! Ganhou essa rodada!",
+    "audio": "audio/narrador/vitoria-carboidrato-09.mp3"
+  },
+  {
+    "id": "narrator.win.carbohydrate.10",
+    "speaker": "narrator",
+    "event": "win",
+    "group": "carbohydrate",
+    "text": "Que carga de energia!",
+    "audio": "audio/narrador/vitoria-carboidrato-10.mp3"
+  },
+  {
+    "id": "narrator.win.fiber.11",
+    "speaker": "narrator",
+    "event": "win",
+    "group": "fiber",
+    "text": "Que pancada de fibra!",
+    "audio": "audio/narrador/vitoria-fibras-11.mp3"
+  },
+  {
+    "id": "narrator.win.fiber.13",
+    "speaker": "narrator",
+    "event": "win",
+    "group": "fiber",
+    "text": "É muita fibra! Rodada sua!",
+    "audio": "audio/narrador/vitoria-fibras-13.mp3"
+  },
+  {
+    "id": "narrator.win.fiber.14",
+    "speaker": "narrator",
+    "event": "win",
+    "group": "fiber",
+    "text": "Essa aí tem fibra pra dar e vender, não é Tião?",
+    "audio": "audio/narrador/vitoria-fibras-14.mp3"
+  },
+  {
+    "id": "narrator.win.fiber.15",
+    "speaker": "narrator",
+    "event": "win",
+    "group": "fiber",
+    "text": "Fibrou bonito! O que que tu achou, Tião?",
+    "audio": "audio/narrador/vitoria-fibras-15.mp3"
+  },
+  {
+    "id": "narrator.win.calories.16",
+    "speaker": "narrator",
+    "event": "win",
+    "group": "calories",
+    "text": "Queimou tudo! E você, Tião, tem gastado caloria?",
+    "audio": "audio/narrador/vitoria-calorias-16.mp3"
+  },
+  {
+    "id": "narrator.win.calories.17",
+    "speaker": "narrator",
+    "event": "win",
+    "group": "calories",
+    "text": "Suor de campeão, gostei dessa!",
+    "audio": "audio/narrador/vitoria-calorias-17.mp3"
+  },
+  {
+    "id": "narrator.win.calories.18",
+    "speaker": "narrator",
+    "event": "win",
+    "group": "calories",
+    "text": "Gastou a energia do corpo inteiro! Fala comigo, meu comentarista!",
+    "audio": "audio/narrador/vitoria-calorias-18.mp3"
+  },
+  {
+    "id": "narrator.win.calories.19",
+    "speaker": "narrator",
+    "event": "win",
+    "group": "calories",
+    "text": "Quanta caloria, vou ver se faço esses esportes também. Tião, você poderia me acompanhar, né?",
+    "audio": "audio/narrador/vitoria-calorias-19.mp3"
+  },
+  {
+    "id": "narrator.win.calories.20",
+    "speaker": "narrator",
+    "event": "win",
+    "group": "calories",
+    "text": "Pegou fogo! Quanta caloria! Essa é sua!",
+    "audio": "audio/narrador/vitoria-calorias-20.mp3"
+  },
+  {
+    "id": "narrator.loss.protein.01",
+    "speaker": "narrator",
+    "event": "loss",
+    "group": "protein",
+    "text": "A banca rival veio com mais proteína! Quem tá na feira não tá pra brincadeira!",
+    "audio": "audio/narrador/derrota-proteina-01.mp3"
+  },
+  {
+    "id": "narrator.loss.protein.02",
+    "speaker": "narrator",
+    "event": "loss",
+    "group": "protein",
+    "text": "Desta vez, o outro lado do balcão tinha mais músculo!",
+    "audio": "audio/narrador/derrota-proteina-02.mp3"
+  },
+  {
+    "id": "narrator.loss.protein.03",
+    "speaker": "narrator",
+    "event": "loss",
+    "group": "protein",
+    "text": "Tá faltando proteína, hein?",
+    "audio": "audio/narrador/derrota-proteina-03.mp3"
+  },
+  {
+    "id": "narrator.loss.protein.04",
+    "speaker": "narrator",
+    "event": "loss",
+    "group": "protein",
+    "text": "Proteína de sobra do lado de lá. Ô Tião, me explica essa.",
+    "audio": "audio/narrador/derrota-proteina-04.mp3"
+  },
+  {
+    "id": "narrator.loss.protein.05",
+    "speaker": "narrator",
+    "event": "loss",
+    "group": "protein",
+    "text": "Levou um muque de proteína, ô Tião!",
+    "audio": "audio/narrador/derrota-proteina-05.mp3"
+  },
+  {
+    "id": "narrator.loss.carbohydrate.06",
+    "speaker": "narrator",
+    "event": "loss",
+    "group": "carbohydrate",
+    "text": "Eita, o rival estava com um tanque mais cheio.",
+    "audio": "audio/narrador/derrota-carboidrato-06.mp3"
+  },
+  {
+    "id": "narrator.loss.carbohydrate.07",
+    "speaker": "narrator",
+    "event": "loss",
+    "group": "carbohydrate",
+    "text": "Ixi! Faltou energia nessa!",
+    "audio": "audio/narrador/derrota-carboidrato-07.mp3"
+  },
+  {
+    "id": "narrator.loss.carbohydrate.08",
+    "speaker": "narrator",
+    "event": "loss",
+    "group": "carbohydrate",
+    "text": "Hihihi, o carboidrato do outro lado ganhou! Sabe que eu acho carboidrato um nome engraçado, Tião?",
+    "audio": "audio/narrador/derrota-carboidrato-08.mp3"
+  },
+  {
+    "id": "narrator.loss.carbohydrate.09",
+    "speaker": "narrator",
+    "event": "loss",
+    "group": "carbohydrate",
+    "text": "Carboidrato! O outro lado tinha mais.",
+    "audio": "audio/narrador/derrota-carboidrato-09.mp3"
+  },
+  {
+    "id": "narrator.loss.carbohydrate.10",
+    "speaker": "narrator",
+    "event": "loss",
+    "group": "carbohydrate",
+    "text": "Carboidrato! Fala comigo, Tião!",
+    "audio": "audio/narrador/derrota-carboidrato-10.mp3"
+  },
+  {
+    "id": "narrator.loss.fiber.11",
+    "speaker": "narrator",
+    "event": "loss",
+    "group": "fiber",
+    "text": "Fibra, fibra, fibra! Aparentemente, eles têm mais!",
+    "audio": "audio/narrador/derrota-fibras-11.mp3"
+  },
+  {
+    "id": "narrator.loss.fiber.12",
+    "speaker": "narrator",
+    "event": "loss",
+    "group": "fiber",
+    "text": "Faltou fibra nessa, não é, Tião? Fala comigo!",
+    "audio": "audio/narrador/derrota-fibras-12.mp3"
+  },
+  {
+    "id": "narrator.loss.fiber.13",
+    "speaker": "narrator",
+    "event": "loss",
+    "group": "fiber",
+    "text": "Estou vendo que a fibra do lado de lá falou mais alto, eu não deixava.",
+    "audio": "audio/narrador/derrota-fibras-13.mp3"
+  },
+  {
+    "id": "narrator.loss.fiber.14",
+    "speaker": "narrator",
+    "event": "loss",
+    "group": "fiber",
+    "text": "Rodada da banca rival, na fibra, na fibra, na fibra!",
+    "audio": "audio/narrador/derrota-fibras-14.mp3"
+  },
+  {
+    "id": "narrator.loss.fiber.15",
+    "speaker": "narrator",
+    "event": "loss",
+    "group": "fiber",
+    "text": "Mais fibra do lado de lá, hein? Me explica isso, Tião!",
+    "audio": "audio/narrador/derrota-fibras-15.mp3"
+  },
+  {
+    "id": "narrator.loss.calories.16",
+    "speaker": "narrator",
+    "event": "loss",
+    "group": "calories",
+    "text": "O rival queimou mais calorias, hein?",
+    "audio": "audio/narrador/derrota-calorias-16.mp3"
+  },
+  {
+    "id": "narrator.loss.calories.17",
+    "speaker": "narrator",
+    "event": "loss",
+    "group": "calories",
+    "text": "O lado de lá tá fazendo treino pesado!",
+    "audio": "audio/narrador/derrota-calorias-17.mp3"
+  },
+  {
+    "id": "narrator.loss.calories.18",
+    "speaker": "narrator",
+    "event": "loss",
+    "group": "calories",
+    "text": "Ih, faltou suor nessa!",
+    "audio": "audio/narrador/derrota-calorias-18.mp3"
+  },
+  {
+    "id": "narrator.loss.calories.19",
+    "speaker": "narrator",
+    "event": "loss",
+    "group": "calories",
+    "text": "O adversário gastou mais energia e levou!",
+    "audio": "audio/narrador/derrota-calorias-19.mp3"
+  },
+  {
+    "id": "narrator.loss.calories.20",
+    "speaker": "narrator",
+    "event": "loss",
+    "group": "calories",
+    "text": "Ih, perdeu no cardio, vê se pode, Tião!",
+    "audio": "audio/narrador/derrota-calorias-20.mp3"
+  },
+  {
+    "id": "narrator.draw.general.01",
+    "speaker": "narrator",
+    "event": "draw",
+    "group": "general",
+    "text": "Empate! Vai tudo pra cesta!",
+    "audio": "audio/narrador/empate-01.mp3"
+  },
+  {
+    "id": "narrator.draw.general.02",
+    "speaker": "narrator",
+    "event": "draw",
+    "group": "general",
+    "text": "Igualzinho! Ninguém leva! Ainda!",
+    "audio": "audio/narrador/empate-02.mp3"
+  },
+  {
+    "id": "narrator.draw.general.03",
+    "speaker": "narrator",
+    "event": "draw",
+    "group": "general",
+    "text": "Deu empate, Tião! Olha aqui!",
+    "audio": "audio/narrador/empate-03.mp3"
+  },
+  {
+    "id": "narrator.draw.general.04",
+    "speaker": "narrator",
+    "event": "draw",
+    "group": "general",
+    "text": "Mesmo número! Que coisa doida!",
+    "audio": "audio/narrador/empate-04.mp3"
+  },
+  {
+    "id": "narrator.draw.general.05",
+    "speaker": "narrator",
+    "event": "draw",
+    "group": "general",
+    "text": "Empatou! A próxima vale o dobro!",
+    "audio": "audio/narrador/empate-05.mp3"
+  },
+  {
+    "id": "narrator.draw.general.06",
+    "speaker": "narrator",
+    "event": "draw",
+    "group": "general",
+    "text": "Ih, ninguém leva! A cesta tá engordando!",
+    "audio": "audio/narrador/empate-06.mp3"
+  },
+  {
+    "id": "narrator.draw.general.07",
+    "speaker": "narrator",
+    "event": "draw",
+    "group": "general",
+    "text": "Empate técnico na feira, até os outros feirantes vieram ver!",
+    "audio": "audio/narrador/empate-07.mp3"
+  },
+  {
+    "id": "narrator.draw.general.08",
+    "speaker": "narrator",
+    "event": "draw",
+    "group": "general",
+    "text": "Ficou no zero a zero! Super PANCs é emoção!",
+    "audio": "audio/narrador/empate-08.mp3"
+  },
+  {
+    "id": "narrator.draw.general.09",
+    "speaker": "narrator",
+    "event": "draw",
+    "group": "general",
+    "text": "Iguais! As cartas vão pra cesta, Tião!",
+    "audio": "audio/narrador/empate-09.mp3"
+  },
+  {
+    "id": "narrator.draw.general.10",
+    "speaker": "narrator",
+    "event": "draw",
+    "group": "general",
+    "text": "Que equilíbrio, Tião! Acredita que foi empate?",
+    "audio": "audio/narrador/empate-10.mp3"
+  },
+  {
+    "id": "narrator.draw.general.11",
+    "speaker": "narrator",
+    "event": "draw",
+    "group": "general",
+    "text": "Empate! Segura essa cesta, Tião!",
+    "audio": "audio/narrador/empate-11.mp3"
+  },
+  {
+    "id": "narrator.draw.general.12",
+    "speaker": "narrator",
+    "event": "draw",
+    "group": "general",
+    "text": "Nem um grama de diferença, que loucura! Super PANCs é emoção!",
+    "audio": "audio/narrador/empate-12.mp3"
+  },
+  {
+    "id": "narrator.draw.general.13",
+    "speaker": "narrator",
+    "event": "draw",
+    "group": "general",
+    "text": "Ponto a ponto! Empatou mesmo, hein? E aí, Tião, o que acontece? Vai pra cesta, né?",
+    "audio": "audio/narrador/empate-13.mp3"
+  },
+  {
+    "id": "narrator.draw.general.14",
+    "speaker": "narrator",
+    "event": "draw",
+    "group": "general",
+    "text": "Deu empate! E sabe quem ganha? A cesta! A cesta agradece!",
+    "audio": "audio/narrador/empate-14.mp3"
+  },
+  {
+    "id": "narrator.draw.general.15",
+    "speaker": "narrator",
+    "event": "draw",
+    "group": "general",
+    "text": "Na trave! Ninguém leva, por enquanto! Tião, a próxima rodada vai ser emocionante!",
+    "audio": "audio/narrador/empate-15.mp3"
+  },
+  {
+    "id": "narrator.draw.general.16",
+    "speaker": "narrator",
+    "event": "draw",
+    "group": "general",
+    "text": "Empate! Clima de tensão na feira, protejam suas hortaliças!",
+    "audio": "audio/narrador/empate-16.mp3"
+  },
+  {
+    "id": "narrator.draw.general.17",
+    "speaker": "narrator",
+    "event": "draw",
+    "group": "general",
+    "text": "Mesmo valor! A cesta tá acumulada!",
+    "audio": "audio/narrador/empate-17.mp3"
+  },
+  {
+    "id": "narrator.draw.general.18",
+    "speaker": "narrator",
+    "event": "draw",
+    "group": "general",
+    "text": "Ninguém tá cedendo, Tião, empate na feira!",
+    "audio": "audio/narrador/empate-18.mp3"
+  },
+  {
+    "id": "narrator.draw.general.19",
+    "speaker": "narrator",
+    "event": "draw",
+    "group": "general",
+    "text": "Presta atenção, Tião! Quem vencer a próxima leva tudo!",
+    "audio": "audio/narrador/empate-19.mp3"
+  },
+  {
+    "id": "narrator.draw.general.20",
+    "speaker": "narrator",
+    "event": "draw",
+    "group": "general",
+    "text": "Hora de tensão! Tirem as hortaliças da sala: empate técnico!",
+    "audio": "audio/narrador/empate-20.mp3"
+  },
+  {
+    "id": "narrator.close-call.general.01",
+    "speaker": "narrator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Foi por um fio de salsinha!",
+    "audio": "audio/narrador/por_pouco-01.mp3"
+  },
+  {
+    "id": "narrator.close-call.general.02",
+    "speaker": "narrator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Foi no detalhe, Tião! Ô, Tião, olha aqui e larga esse pastel!",
+    "audio": "audio/narrador/por_pouco-02.mp3"
+  },
+  {
+    "id": "narrator.close-call.general.03",
+    "speaker": "narrator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Na raspa do tacho! Nossa, que jogada!",
+    "audio": "audio/narrador/por_pouco-03.mp3"
+  },
+  {
+    "id": "narrator.close-call.general.04",
+    "speaker": "narrator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Nossa, que diferença diminuta, Tião! Já tinha visto essa?",
+    "audio": "audio/narrador/por_pouco-04.mp3"
+  },
+  {
+    "id": "narrator.close-call.general.05",
+    "speaker": "narrator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Que sufoco, foi por pouco! Chama a dona Maria pra avaliar certinho aqui.",
+    "audio": "audio/narrador/por_pouco-05.mp3"
+  },
+  {
+    "id": "narrator.close-call.general.06",
+    "speaker": "narrator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Essa foi decidida na balança! Tião, pesa aí pra ver se tá certo isso.",
+    "audio": "audio/narrador/por_pouco-06.mp3"
+  },
+  {
+    "id": "narrator.close-call.general.07",
+    "speaker": "narrator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Nossa, Tião, com todos os seus anos de feira, já tinha visto isso?",
+    "audio": "audio/narrador/por_pouco-07.mp3"
+  },
+  {
+    "id": "narrator.close-call.general.08",
+    "speaker": "narrator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Por um triz!",
+    "audio": "audio/narrador/por_pouco-08.mp3"
+  },
+  {
+    "id": "narrator.close-call.general.09",
+    "speaker": "narrator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Essa foi no limite da balança! A dona Maria está desacreditada aqui do meu lado.",
+    "audio": "audio/narrador/por_pouco-09.mp3"
+  },
+  {
+    "id": "narrator.close-call.general.10",
+    "speaker": "narrator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Apertadinho demais! Chama o VAR! Ué, como assim não tem VAR, Tião?",
+    "audio": "audio/narrador/por_pouco-10.mp3"
+  },
+  {
+    "id": "narrator.close-call.general.11",
+    "speaker": "narrator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Eita, essa foi na pontinha da folha!",
+    "audio": "audio/narrador/por_pouco-11.mp3"
+  },
+  {
+    "id": "narrator.close-call.general.12",
+    "speaker": "narrator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Quase empate! Quase! Nossa! Emoção é com Super PANCs!",
+    "audio": "audio/narrador/por_pouco-12.mp3"
+  },
+  {
+    "id": "narrator.close-call.general.13",
+    "speaker": "narrator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Foi no centímetro!",
+    "audio": "audio/narrador/por_pouco-13.mp3"
+  },
+  {
+    "id": "narrator.close-call.general.14",
+    "speaker": "narrator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Que disputa emocionante! Por muito pouco!",
+    "audio": "audio/narrador/por_pouco-14.mp3"
+  },
+  {
+    "id": "narrator.close-call.general.15",
+    "speaker": "narrator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Nessa, todo mundo ficou com o coração na boca. O Tião tá aqui com o pastel na boca. Ha, ha, ha!",
+    "audio": "audio/narrador/por_pouco-15.mp3"
+  },
+  {
+    "id": "narrator.close-call.general.16",
+    "speaker": "narrator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Diferença mínima! Que coisa! Alguém vai ficar triste, hein?",
+    "audio": "audio/narrador/por_pouco-16.mp3"
+  },
+  {
+    "id": "narrator.close-call.general.17",
+    "speaker": "narrator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Foi no último suspiro! Falando nisso, alguém vende suspiro aqui na feira?",
+    "audio": "audio/narrador/por_pouco-17.mp3"
+  },
+  {
+    "id": "narrator.close-call.general.18",
+    "speaker": "narrator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Na unha! O que você achou, Tião?",
+    "audio": "audio/narrador/por_pouco-18.mp3"
+  },
+  {
+    "id": "narrator.close-call.general.19",
+    "speaker": "narrator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Raspou! Esse jogo está emocionante! Ninguém consegue parar de ver!",
+    "audio": "audio/narrador/por_pouco-19.mp3"
+  },
+  {
+    "id": "narrator.close-call.general.20",
+    "speaker": "narrator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Pesou na balança! Por pouquinho! Alguém me segura!",
+    "audio": "audio/narrador/por_pouco-20.mp3"
+  },
+  {
+    "id": "narrator.player-streak.general.01",
+    "speaker": "narrator",
+    "event": "player-streak",
+    "group": "general",
+    "text": "Já ganhou quantas seguidas? Tá voando!",
+    "audio": "audio/narrador/sequencia_jogador-01.mp3"
+  },
+  {
+    "id": "narrator.player-streak.general.02",
+    "speaker": "narrator",
+    "event": "player-streak",
+    "group": "general",
+    "text": "Ninguém segura, tá ganhando todas! Já viu isso, Tião?",
+    "audio": "audio/narrador/sequencia_jogador-02.mp3"
+  },
+  {
+    "id": "narrator.player-streak.general.03",
+    "speaker": "narrator",
+    "event": "player-streak",
+    "group": "general",
+    "text": "Que fase! Mais uma! É uma máquina! Isso é Super PANCs!",
+    "audio": "audio/narrador/sequencia_jogador-03.mp3"
+  },
+  {
+    "id": "narrator.player-streak.general.04",
+    "speaker": "narrator",
+    "event": "player-streak",
+    "group": "general",
+    "text": "Tá com a mão quente! Que loucura!",
+    "audio": "audio/narrador/sequencia_jogador-04.mp3"
+  },
+  {
+    "id": "narrator.player-streak.general.05",
+    "speaker": "narrator",
+    "event": "player-streak",
+    "group": "general",
+    "text": "Agora embalou de vez! Tião, vem conhecer o prodígio!",
+    "audio": "audio/narrador/sequencia_jogador-05.mp3"
+  },
+  {
+    "id": "narrator.player-streak.general.06",
+    "speaker": "narrator",
+    "event": "player-streak",
+    "group": "general",
+    "text": "Ih, virou um passeio na feira!",
+    "audio": "audio/narrador/sequencia_jogador-06.mp3"
+  },
+  {
+    "id": "narrator.player-streak.general.07",
+    "speaker": "narrator",
+    "event": "player-streak",
+    "group": "general",
+    "text": "Tá em chamas! Mas cuidado com esse fogo, que aqui é uma feira, hein?",
+    "audio": "audio/narrador/sequencia_jogador-07.mp3"
+  },
+  {
+    "id": "narrator.player-streak.general.12",
+    "speaker": "narrator",
+    "event": "player-streak",
+    "group": "general",
+    "text": "Ih, tô vendo que o freguês virou dono da banca!",
+    "audio": "audio/narrador/sequencia_jogador-12.mp3"
+  },
+  {
+    "id": "narrator.rival-streak.general.01",
+    "speaker": "narrator",
+    "event": "rival-streak",
+    "group": "general",
+    "text": "O rival embalou! Alguém tem que mudar a estratégia.",
+    "audio": "audio/narrador/sequencia_rival-01.mp3"
+  },
+  {
+    "id": "narrator.rival-streak.general.02",
+    "speaker": "narrator",
+    "event": "rival-streak",
+    "group": "general",
+    "text": "Do outro lado, a sequência é perigosa, me segura, Tião!",
+    "audio": "audio/narrador/sequencia_rival-02.mp3"
+  },
+  {
+    "id": "narrator.rival-streak.general.03",
+    "speaker": "narrator",
+    "event": "rival-streak",
+    "group": "general",
+    "text": "Ihhh, melhor acordar, que o rival não para! Olha lá, Tião! Olha lá, Tião!",
+    "audio": "audio/narrador/sequencia_rival-03.mp3"
+  },
+  {
+    "id": "narrator.rival-streak.general.04",
+    "speaker": "narrator",
+    "event": "rival-streak",
+    "group": "general",
+    "text": "A banca rival tá em chamas! Alguém chama os bombeiros!",
+    "audio": "audio/narrador/sequencia_rival-04.mp3"
+  },
+  {
+    "id": "narrator.rival-streak.general.06",
+    "speaker": "narrator",
+    "event": "rival-streak",
+    "group": "general",
+    "text": "Tá na hora de reagir! Alguém chama a ora-pro-nóbis? Alguém? Alguém?",
+    "audio": "audio/narrador/sequencia_rival-06.mp3"
+  },
+  {
+    "id": "narrator.rival-streak.general.11",
+    "speaker": "narrator",
+    "event": "rival-streak",
+    "group": "general",
+    "text": "Precisa virar esse jogo, ajuda lá, Tião, larga esse pastel!",
+    "audio": "audio/narrador/sequencia_rival-11.mp3"
+  },
+  {
+    "id": "narrator.rival-streak.general.16",
+    "speaker": "narrator",
+    "event": "rival-streak",
+    "group": "general",
+    "text": "Respira e escolhe com calma: ora-pro-nóbis ou a carta que tá na sua mão. Tião? Ei, cadê o Tião?",
+    "audio": "audio/narrador/sequencia_rival-16.mp3"
+  },
+  {
+    "id": "narrator.rival-streak.general.17",
+    "speaker": "narrator",
+    "event": "rival-streak",
+    "group": "general",
+    "text": "Não deixe o rival embalar! A experiência na feira é impressionante, não é, Tião? Que loucura!",
+    "audio": "audio/narrador/sequencia_rival-17.mp3"
+  },
+  {
+    "id": "narrator.basket.general.01",
+    "speaker": "narrator",
+    "event": "basket",
+    "group": "general",
+    "text": "Ei, leva a cesta inteira!",
+    "audio": "audio/narrador/levou_cesta-01.mp3"
+  },
+  {
+    "id": "narrator.basket.general.02",
+    "speaker": "narrator",
+    "event": "basket",
+    "group": "general",
+    "text": "Cesta esvaziada! Que colheita linda!",
+    "audio": "audio/narrador/levou_cesta-02.mp3"
+  },
+  {
+    "id": "narrator.basket.general.03",
+    "speaker": "narrator",
+    "event": "basket",
+    "group": "general",
+    "text": "Levou tudo que tava na cesta! Que beleza, que beleza!",
+    "audio": "audio/narrador/levou_cesta-03.mp3"
+  },
+  {
+    "id": "narrator.basket.general.05",
+    "speaker": "narrator",
+    "event": "basket",
+    "group": "general",
+    "text": "Que feira! A cesta tem dono! E não é você, Tião!",
+    "audio": "audio/narrador/levou_cesta-05.mp3"
+  },
+  {
+    "id": "narrator.basket.general.08",
+    "speaker": "narrator",
+    "event": "basket",
+    "group": "general",
+    "text": "Ih, pegou o acumulado, isso é satisfatório, hein?",
+    "audio": "audio/narrador/levou_cesta-08.mp3"
+  },
+  {
+    "id": "narrator.basket.general.10",
+    "speaker": "narrator",
+    "event": "basket",
+    "group": "general",
+    "text": "A cesta mudou de lado, virou a casaca! Alguém viu? Tião, presta atenção, filho!",
+    "audio": "audio/narrador/levou_cesta-10.mp3"
+  },
+  {
+    "id": "narrator.basket.general.16",
+    "speaker": "narrator",
+    "event": "basket",
+    "group": "general",
+    "text": "Bingo! Bingo na feira!",
+    "audio": "audio/narrador/levou_cesta-16.mp3"
+  },
+  {
+    "id": "narrator.basket.general.19",
+    "speaker": "narrator",
+    "event": "basket",
+    "group": "general",
+    "text": "Eita! Levou a feira inteira!",
+    "audio": "audio/narrador/levou_cesta-19.mp3"
+  },
+  {
+    "id": "narrator.player-super.general.01",
+    "speaker": "narrator",
+    "event": "player-super",
+    "group": "general",
+    "text": "Super PANC! Super PANC! Ninguém segura!",
+    "audio": "audio/narrador/super_trunfo_jogador-01.mp3"
+  },
+  {
+    "id": "narrator.player-super.general.02",
+    "speaker": "narrator",
+    "event": "player-super",
+    "group": "general",
+    "text": "Ora-pro-nóbis entrou em campo, hein? Ninguém segura!",
+    "audio": "audio/narrador/super_trunfo_jogador-02.mp3"
+  },
+  {
+    "id": "narrator.player-super.general.04",
+    "speaker": "narrator",
+    "event": "player-super",
+    "group": "general",
+    "text": "Ih, a rainha das PANCs chegou!",
+    "audio": "audio/narrador/super_trunfo_jogador-04.mp3"
+  },
+  {
+    "id": "narrator.player-super.general.05",
+    "speaker": "narrator",
+    "event": "player-super",
+    "group": "general",
+    "text": "Super PANC na mesa! Não tem pra ninguém!",
+    "audio": "audio/narrador/super_trunfo_jogador-05.mp3"
+  },
+  {
+    "id": "narrator.player-super.general.06",
+    "speaker": "narrator",
+    "event": "player-super",
+    "group": "general",
+    "text": "Ora-pro-nóbis, ora-pro-nóbis, ora-pro-nóbis! Imbatível!",
+    "audio": "audio/narrador/super_trunfo_jogador-06.mp3"
+  },
+  {
+    "id": "narrator.player-super.general.09",
+    "speaker": "narrator",
+    "event": "player-super",
+    "group": "general",
+    "text": "Apareceu a Super PANC, e a torcida enlouquece!",
+    "audio": "audio/narrador/super_trunfo_jogador-09.mp3"
+  },
+  {
+    "id": "narrator.player-super.general.14",
+    "speaker": "narrator",
+    "event": "player-super",
+    "group": "general",
+    "text": "Abre alas pra Ora-pro-nóbis!",
+    "audio": "audio/narrador/super_trunfo_jogador-14.mp3"
+  },
+  {
+    "id": "narrator.player-super.general.16",
+    "speaker": "narrator",
+    "event": "player-super",
+    "group": "general",
+    "text": "Super PANC! Fim de papo!",
+    "audio": "audio/narrador/super_trunfo_jogador-16.mp3"
+  },
+  {
+    "id": "narrator.rival-super.general.01",
+    "speaker": "narrator",
+    "event": "rival-super",
+    "group": "general",
+    "text": "Ih, o rival tinha a Super PANC!",
+    "audio": "audio/narrador/super_trunfo_rival-01.mp3"
+  },
+  {
+    "id": "narrator.rival-super.general.02",
+    "speaker": "narrator",
+    "event": "rival-super",
+    "group": "general",
+    "text": "Ora-pro-nóbis do lado de lá!",
+    "audio": "audio/narrador/super_trunfo_rival-02.mp3"
+  },
+  {
+    "id": "narrator.rival-super.general.04",
+    "speaker": "narrator",
+    "event": "rival-super",
+    "group": "general",
+    "text": "Doeu! Super PANC rival!",
+    "audio": "audio/narrador/super_trunfo_rival-04.mp3"
+  },
+  {
+    "id": "narrator.rival-super.general.06",
+    "speaker": "narrator",
+    "event": "rival-super",
+    "group": "general",
+    "text": "Contra a Super PANC, nem adianta! Fala aí, Tião!",
+    "audio": "audio/narrador/super_trunfo_rival-06.mp3"
+  },
+  {
+    "id": "narrator.rival-super.general.09",
+    "speaker": "narrator",
+    "event": "rival-super",
+    "group": "general",
+    "text": "Foi a ora-pro-nóbis, a rainha!",
+    "audio": "audio/narrador/super_trunfo_rival-09.mp3"
+  },
+  {
+    "id": "narrator.rival-super.general.10",
+    "speaker": "narrator",
+    "event": "rival-super",
+    "group": "general",
+    "text": "Que azar! Super Trunfo do lado de lá!",
+    "audio": "audio/narrador/super_trunfo_rival-10.mp3"
+  },
+  {
+    "id": "narrator.rival-super.general.16",
+    "speaker": "narrator",
+    "event": "rival-super",
+    "group": "general",
+    "text": "Dica: contra outra PANC, ela não é imbatível. Respeito à rainha!",
+    "audio": "audio/narrador/super_trunfo_rival-16.mp3"
+  },
+  {
+    "id": "narrator.rival-super.general.20",
+    "speaker": "narrator",
+    "event": "rival-super",
+    "group": "general",
+    "text": "Só uma PANC enfrenta a ora-pro-nóbis! A rainha permanece invencível!",
+    "audio": "audio/narrador/super_trunfo_rival-20.mp3"
+  },
+  {
+    "id": "narrator.last-round.general.01",
+    "speaker": "narrator",
+    "event": "last-round",
+    "group": "general",
+    "text": "Última rodada! É tudo ou nada!",
+    "audio": "audio/narrador/ultima_rodada-01.mp3"
+  },
+  {
+    "id": "narrator.last-round.general.03",
+    "speaker": "narrator",
+    "event": "last-round",
+    "group": "general",
+    "text": "Rodada final, é coração na mão!",
+    "audio": "audio/narrador/ultima_rodada-03.mp3"
+  },
+  {
+    "id": "narrator.last-round.general.04",
+    "speaker": "narrator",
+    "event": "last-round",
+    "group": "general",
+    "text": "É agora ou nunca!",
+    "audio": "audio/narrador/ultima_rodada-04.mp3"
+  },
+  {
+    "id": "narrator.last-round.general.07",
+    "speaker": "narrator",
+    "event": "last-round",
+    "group": "general",
+    "text": "Decisão! Última rodada, Tião!",
+    "audio": "audio/narrador/ultima_rodada-07.mp3"
+  },
+  {
+    "id": "narrator.last-round.general.11",
+    "speaker": "narrator",
+    "event": "last-round",
+    "group": "general",
+    "text": "Hora da xepa, hein? Última rodada!",
+    "audio": "audio/narrador/ultima_rodada-11.mp3"
+  },
+  {
+    "id": "narrator.last-round.general.14",
+    "speaker": "narrator",
+    "event": "last-round",
+    "group": "general",
+    "text": "Uma rodada pra entrar na história!",
+    "audio": "audio/narrador/ultima_rodada-14.mp3"
+  },
+  {
+    "id": "narrator.last-round.general.16",
+    "speaker": "narrator",
+    "event": "last-round",
+    "group": "general",
+    "text": "Não tem prorrogação, é a última rodada do Super PANCs!",
+    "audio": "audio/narrador/ultima_rodada-16.mp3"
+  },
+  {
+    "id": "narrator.last-round.general.20",
+    "speaker": "narrator",
+    "event": "last-round",
+    "group": "general",
+    "text": "Sem segunda chance. Última rodada. Tião, segura o pastel!",
+    "audio": "audio/narrador/ultima_rodada-20.mp3"
+  },
+  {
+    "id": "narrator.match-win.general.01",
+    "speaker": "narrator",
+    "event": "match-win",
+    "group": "general",
+    "text": "É campeão! Campeão da feira!",
+    "audio": "audio/narrador/fim_vitoria-01.mp3"
+  },
+  {
+    "id": "narrator.match-win.general.02",
+    "speaker": "narrator",
+    "event": "match-win",
+    "group": "general",
+    "text": "Acabou! Acabou! Acabou! É campeão!",
+    "audio": "audio/narrador/fim_vitoria-02.mp3"
+  },
+  {
+    "id": "narrator.match-win.general.04",
+    "speaker": "narrator",
+    "event": "match-win",
+    "group": "general",
+    "text": "E eu vou te falar: a feira tem um novo dono, campeão!",
+    "audio": "audio/narrador/fim_vitoria-04.mp3"
+  },
+  {
+    "id": "narrator.match-win.general.06",
+    "speaker": "narrator",
+    "event": "match-win",
+    "group": "general",
+    "text": "Campeão! A sacola tá cheia!",
+    "audio": "audio/narrador/fim_vitoria-06.mp3"
+  },
+  {
+    "id": "narrator.match-win.general.09",
+    "speaker": "narrator",
+    "event": "match-win",
+    "group": "general",
+    "text": "Pode comemorar, a feira é sua!",
+    "audio": "audio/narrador/fim_vitoria-09.mp3"
+  },
+  {
+    "id": "narrator.match-win.general.12",
+    "speaker": "narrator",
+    "event": "match-win",
+    "group": "general",
+    "text": "E o troféu vai para o maioral das PANCs! PANCs, PANCs, PANCs!",
+    "audio": "audio/narrador/fim_vitoria-12.mp3"
+  },
+  {
+    "id": "narrator.match-win.general.16",
+    "speaker": "narrator",
+    "event": "match-win",
+    "group": "general",
+    "text": "Levou o caneco da feira, e vai com caldo de cana.",
+    "audio": "audio/narrador/fim_vitoria-16.mp3"
+  },
+  {
+    "id": "narrator.match-win.general.20",
+    "speaker": "narrator",
+    "event": "match-win",
+    "group": "general",
+    "text": "Taça numa mão, pastel na outra e brinde de caldo de cana: campeão!",
+    "audio": "audio/narrador/fim_vitoria-20.mp3"
+  },
+  {
+    "id": "narrator.match-loss.general.01",
+    "speaker": "narrator",
+    "event": "match-loss",
+    "group": "general",
+    "text": "Fim de jogo! Dessa vez não deu, mas fala com o Tião ali que ele divide o pastelzinho.",
+    "audio": "audio/narrador/fim_derrota-01.mp3"
+  },
+  {
+    "id": "narrator.match-loss.general.03",
+    "speaker": "narrator",
+    "event": "match-loss",
+    "group": "general",
+    "text": "Não foi hoje, mas teve luta! Pelo menos você pode pegar a xepa. E, Tião, me dá um pedaço desse pastel aí.",
+    "audio": "audio/narrador/fim_derrota-03.mp3"
+  },
+  {
+    "id": "narrator.match-loss.general.04",
+    "speaker": "narrator",
+    "event": "match-loss",
+    "group": "general",
+    "text": "Fim de feira, fim de transmissão. Abraço, Tião, te vejo na próxima semana. Ainda não acabou o pastel?",
+    "audio": "audio/narrador/fim_derrota-04.mp3"
+  },
+  {
+    "id": "narrator.match-loss.general.05",
+    "speaker": "narrator",
+    "event": "match-loss",
+    "group": "general",
+    "text": "O rival levou essa. A próxima é sua!",
+    "audio": "audio/narrador/fim_derrota-05.mp3"
+  },
+  {
+    "id": "narrator.match-loss.general.06",
+    "speaker": "narrator",
+    "event": "match-loss",
+    "group": "general",
+    "text": "Derrota, mas de cabeça erguida!",
+    "audio": "audio/narrador/fim_derrota-06.mp3"
+  },
+  {
+    "id": "narrator.match-loss.general.11",
+    "speaker": "narrator",
+    "event": "match-loss",
+    "group": "general",
+    "text": "Perdeu a batalha, não a guerra!",
+    "audio": "audio/narrador/fim_derrota-11.mp3"
+  },
+  {
+    "id": "narrator.match-loss.general.15",
+    "speaker": "narrator",
+    "event": "match-loss",
+    "group": "general",
+    "text": "Não deu! Mas a revanche tá aí.",
+    "audio": "audio/narrador/fim_derrota-15.mp3"
+  },
+  {
+    "id": "narrator.match-loss.general.19",
+    "speaker": "narrator",
+    "event": "match-loss",
+    "group": "general",
+    "text": "O rival venceu, mas você jogou bem!",
+    "audio": "audio/narrador/fim_derrota-19.mp3"
+  },
+  {
+    "id": "narrator.match-draw.general.01",
+    "speaker": "narrator",
+    "event": "match-draw",
+    "group": "general",
+    "text": "Empate! Ninguém leva a feira! Tião, me explica as regras aí, não vem me dizer que foi você que ganhou!",
+    "audio": "audio/narrador/fim_empate-01.mp3"
+  },
+  {
+    "id": "narrator.match-draw.general.02",
+    "speaker": "narrator",
+    "event": "match-draw",
+    "group": "general",
+    "text": "Fim de jogo, tudo igual! Até a próxima semana, Tião!",
+    "audio": "audio/narrador/fim_empate-02.mp3"
+  },
+  {
+    "id": "narrator.match-draw.general.04",
+    "speaker": "narrator",
+    "event": "match-draw",
+    "group": "general",
+    "text": "Acabou empatado! Vale revanche!",
+    "audio": "audio/narrador/fim_empate-04.mp3"
+  },
+  {
+    "id": "narrator.match-draw.general.06",
+    "speaker": "narrator",
+    "event": "match-draw",
+    "group": "general",
+    "text": "Empate! Cada um com sua sacola!",
+    "audio": "audio/narrador/fim_empate-06.mp3"
+  },
+  {
+    "id": "narrator.match-draw.general.09",
+    "speaker": "narrator",
+    "event": "match-draw",
+    "group": "general",
+    "text": "Iguais até o fim!",
+    "audio": "audio/narrador/fim_empate-09.mp3"
+  },
+  {
+    "id": "narrator.match-draw.general.12",
+    "speaker": "narrator",
+    "event": "match-draw",
+    "group": "general",
+    "text": "Divide o troféu!",
+    "audio": "audio/narrador/fim_empate-12.mp3"
+  },
+  {
+    "id": "narrator.match-draw.general.13",
+    "speaker": "narrator",
+    "event": "match-draw",
+    "group": "general",
+    "text": "Deu empate! Desempata na revanche?",
+    "audio": "audio/narrador/fim_empate-13.mp3"
+  },
+  {
+    "id": "narrator.match-draw.general.20",
+    "speaker": "narrator",
+    "event": "match-draw",
+    "group": "general",
+    "text": "Equilíbrio total! Empate!",
+    "audio": "audio/narrador/fim_empate-20.mp3"
+  },
+  {
+    "id": "commentator.match-start.general.01",
+    "speaker": "commentator",
+    "event": "match-start",
+    "group": "general",
+    "text": "Trouxe sacola extra! É hoje que eu levo tudo!",
+    "audio": "audio/comentarista/inicio_partida-01.mp3"
+  },
+  {
+    "id": "commentator.match-start.general.02",
+    "speaker": "commentator",
+    "event": "match-start",
+    "group": "general",
+    "text": "Já comi três pastéis só de nervoso!",
+    "audio": "audio/comentarista/inicio_partida-02.mp3"
+  },
+  {
+    "id": "commentator.match-start.general.03",
+    "speaker": "commentator",
+    "event": "match-start",
+    "group": "general",
+    "text": "Cheguei! Guardaram meu banquinho?",
+    "audio": "audio/comentarista/inicio_partida-03.mp3"
+  },
+  {
+    "id": "commentator.match-start.general.04",
+    "speaker": "commentator",
+    "event": "match-start",
+    "group": "general",
+    "text": "Ô moço, é aqui o jogo da salada?",
+    "audio": "audio/comentarista/inicio_partida-04.mp3"
+  },
+  {
+    "id": "commentator.win.general.01",
+    "speaker": "commentator",
+    "event": "win",
+    "group": "general",
+    "text": "Isso! Eu sabia! Quer dizer, eu não sabia, mas torci!",
+    "audio": "audio/comentarista/vitoria-01.mp3"
+  },
+  {
+    "id": "commentator.win.general.02",
+    "speaker": "commentator",
+    "event": "win",
+    "group": "general",
+    "text": "Ganhou! Eu comemorava com caldo de cana!",
+    "audio": "audio/comentarista/vitoria-02.mp3"
+  },
+  {
+    "id": "commentator.win.general.03",
+    "speaker": "commentator",
+    "event": "win",
+    "group": "general",
+    "text": "Que jogada! Até o chuchu aplaudiu!",
+    "audio": "audio/comentarista/vitoria-03.mp3"
+  },
+  {
+    "id": "commentator.win.general.06",
+    "speaker": "commentator",
+    "event": "win",
+    "group": "general",
+    "text": "Golaço! Ou é cestaço? Sei lá, ganhou!",
+    "audio": "audio/comentarista/vitoria-06.mp3"
+  },
+  {
+    "id": "commentator.loss.general.01",
+    "speaker": "commentator",
+    "event": "loss",
+    "group": "general",
+    "text": "Haha, calma, que feira tem toda semana!",
+    "audio": "audio/comentarista/derrota-01.mp3"
+  },
+  {
+    "id": "commentator.loss.general.02",
+    "speaker": "commentator",
+    "event": "loss",
+    "group": "general",
+    "text": "Hihihi, essa escorregou na casca de banana!",
+    "audio": "audio/comentarista/derrota-02.mp3"
+  },
+  {
+    "id": "commentator.loss.general.04",
+    "speaker": "commentator",
+    "event": "loss",
+    "group": "general",
+    "text": "Eu teria escolhido igualzinho, viu? Alguém traz um cafezinho pro comentarista, por favor?",
+    "audio": "audio/comentarista/derrota-04.mp3"
+  },
+  {
+    "id": "commentator.loss.general.09",
+    "speaker": "commentator",
+    "event": "loss",
+    "group": "general",
+    "text": "Bola pra frente, que alface pra trás não anda!",
+    "audio": "audio/comentarista/derrota-09.mp3"
+  },
+  {
+    "id": "commentator.draw.general.01",
+    "speaker": "commentator",
+    "event": "draw",
+    "group": "general",
+    "text": "Olha lá, empatou! Vão ter que dividir o pastel!",
+    "audio": "audio/comentarista/empate-01.mp3"
+  },
+  {
+    "id": "commentator.draw.general.02",
+    "speaker": "commentator",
+    "event": "draw",
+    "group": "general",
+    "text": "Igualzinho! Parece eu e meu primo Joel, lá de Macaé. Ele também gosta de caldo de cana.",
+    "audio": "audio/comentarista/empate-02.mp3"
+  },
+  {
+    "id": "commentator.draw.general.03",
+    "speaker": "commentator",
+    "event": "draw",
+    "group": "general",
+    "text": "Ninguém ganhou? Ganhei eu, que tô assistindo!",
+    "audio": "audio/comentarista/empate-03.mp3"
+  },
+  {
+    "id": "commentator.draw.general.04",
+    "speaker": "commentator",
+    "event": "draw",
+    "group": "general",
+    "text": "Hihihi, empate é igual chuchu: ninguém sabe o gosto! Haha!",
+    "audio": "audio/comentarista/empate-04.mp3"
+  },
+  {
+    "id": "commentator.close-call.general.01",
+    "speaker": "commentator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Nu, por um fio de cabelo de milho!",
+    "audio": "audio/comentarista/por_pouco-01.mp3"
+  },
+  {
+    "id": "commentator.close-call.general.02",
+    "speaker": "commentator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Foi tão perto que eu nem vi. Acho que preciso de óculos.",
+    "audio": "audio/comentarista/por_pouco-02.mp3"
+  },
+  {
+    "id": "commentator.close-call.general.03",
+    "speaker": "commentator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Quase que eu engasgo com a pamonha!",
+    "audio": "audio/comentarista/por_pouco-03.mp3"
+  },
+  {
+    "id": "commentator.close-call.general.04",
+    "speaker": "commentator",
+    "event": "close-call",
+    "group": "general",
+    "text": "Isso foi mais apertado que ônibus de feira!",
+    "audio": "audio/comentarista/por_pouco-04.mp3"
+  },
+  {
+    "id": "commentator.player-streak.general.01",
+    "speaker": "commentator",
+    "event": "player-streak",
+    "group": "general",
+    "text": "Esse aí tá comendo espinafre escondido!",
+    "audio": "audio/comentarista/sequencia_jogador-01.mp3"
+  },
+  {
+    "id": "commentator.player-streak.general.03",
+    "speaker": "commentator",
+    "event": "player-streak",
+    "group": "general",
+    "text": "Separa a caneta, que já tô na fila do autógrafo!",
+    "audio": "audio/comentarista/sequencia_jogador-03.mp3"
+  },
+  {
+    "id": "commentator.player-streak.general.06",
+    "speaker": "commentator",
+    "event": "player-streak",
+    "group": "general",
+    "text": "Ih, vou começar a cobrar ingresso!",
+    "audio": "audio/comentarista/sequencia_jogador-06.mp3"
+  },
+  {
+    "id": "commentator.player-streak.general.07",
+    "speaker": "commentator",
+    "event": "player-streak",
+    "group": "general",
+    "text": "Oh! Alguém chama o bombeiro, que isso aqui tá pegando fogo!",
+    "audio": "audio/comentarista/sequencia_jogador-07.mp3"
+  },
+  {
+    "id": "commentator.rival-streak.general.02",
+    "speaker": "commentator",
+    "event": "rival-streak",
+    "group": "general",
+    "text": "Me vê uns legumes, Dona Cida, vou fazer uma simpatia aqui, não é possível!",
+    "audio": "audio/comentarista/sequencia_rival-02.mp3"
+  },
+  {
+    "id": "commentator.rival-streak.general.03",
+    "speaker": "commentator",
+    "event": "rival-streak",
+    "group": "general",
+    "text": "Vou cruzar os dedos... e dos pés também!",
+    "audio": "audio/comentarista/sequencia_rival-03.mp3"
+  },
+  {
+    "id": "commentator.rival-streak.general.07",
+    "speaker": "commentator",
+    "event": "rival-streak",
+    "group": "general",
+    "text": "Calma! Isso é fase! Fase passa, igual banana madura!",
+    "audio": "audio/comentarista/sequencia_rival-07.mp3"
+  },
+  {
+    "id": "commentator.rival-streak.general.10",
+    "speaker": "commentator",
+    "event": "rival-streak",
+    "group": "general",
+    "text": "Vou ter que botar a camisa da sorte. Pena que sujei de molho. Será que é isso?",
+    "audio": "audio/comentarista/sequencia_rival-10.mp3"
+  },
+  {
+    "id": "commentator.basket.general.02",
+    "speaker": "commentator",
+    "event": "basket",
+    "group": "general",
+    "text": "Que sacolada! Vai precisar de carrinho, hein? Posso ajudar!",
+    "audio": "audio/comentarista/levou_cesta-02.mp3"
+  },
+  {
+    "id": "commentator.basket.general.03",
+    "speaker": "commentator",
+    "event": "basket",
+    "group": "general",
+    "text": "Isso é que é fazer a feira! Quer ajuda? Posso ser seu chofer!",
+    "audio": "audio/comentarista/levou_cesta-03.mp3"
+  },
+  {
+    "id": "commentator.basket.general.05",
+    "speaker": "commentator",
+    "event": "basket",
+    "group": "general",
+    "text": "Levou o acumulado, hein? Vai pagar o pastel pra todo mundo!",
+    "audio": "audio/comentarista/levou_cesta-05.mp3"
+  },
+  {
+    "id": "commentator.basket.general.10",
+    "speaker": "commentator",
+    "event": "basket",
+    "group": "general",
+    "text": "Ah, a cesta tinha dono! E não é que tinha? E não é que tinha!",
+    "audio": "audio/comentarista/levou_cesta-10.mp3"
+  },
+  {
+    "id": "commentator.player-super.general.01",
+    "speaker": "commentator",
+    "event": "player-super",
+    "group": "general",
+    "text": "Ora-pro-nóbis! Eu rezo toda vez que ela aparece!",
+    "audio": "audio/comentarista/super_trunfo_jogador-01.mp3"
+  },
+  {
+    "id": "commentator.player-super.general.03",
+    "speaker": "commentator",
+    "event": "player-super",
+    "group": "general",
+    "text": "Chegou a rainha, hein? Alguém estende o tapete!",
+    "audio": "audio/comentarista/super_trunfo_jogador-03.mp3"
+  },
+  {
+    "id": "commentator.player-super.general.06",
+    "speaker": "commentator",
+    "event": "player-super",
+    "group": "general",
+    "text": "Ora-pro-nóbis, ora por mim também!",
+    "audio": "audio/comentarista/super_trunfo_jogador-06.mp3"
+  },
+  {
+    "id": "commentator.player-super.general.10",
+    "speaker": "commentator",
+    "event": "player-super",
+    "group": "general",
+    "text": "Ai, me arrepiei todinho!",
+    "audio": "audio/comentarista/super_trunfo_jogador-10.mp3"
+  },
+  {
+    "id": "commentator.rival-super.general.01",
+    "speaker": "commentator",
+    "event": "rival-super",
+    "group": "general",
+    "text": "Ih! Rezaram a ora-pro-nóbis do lado errado!",
+    "audio": "audio/comentarista/super_trunfo_rival-01.mp3"
+  },
+  {
+    "id": "commentator.rival-super.general.03",
+    "speaker": "commentator",
+    "event": "rival-super",
+    "group": "general",
+    "text": "Doeu, mas foi pra rainha! Tem que respeitar!",
+    "audio": "audio/comentarista/super_trunfo_rival-03.mp3"
+  },
+  {
+    "id": "commentator.rival-super.general.06",
+    "speaker": "commentator",
+    "event": "rival-super",
+    "group": "general",
+    "text": "Reza a lenda que outra PANC derruba ela!",
+    "audio": "audio/comentarista/super_trunfo_rival-06.mp3"
+  },
+  {
+    "id": "commentator.rival-super.general.09",
+    "speaker": "commentator",
+    "event": "rival-super",
+    "group": "general",
+    "text": "Vamos lá! Perder pra ora-pro-nóbis não é vergonha, é honra!",
+    "audio": "audio/comentarista/super_trunfo_rival-09.mp3"
+  },
+  {
+    "id": "commentator.last-round.general.01",
+    "speaker": "commentator",
+    "event": "last-round",
+    "group": "general",
+    "text": "Já é a última? Mas eu nem terminei meu pastel!",
+    "audio": "audio/comentarista/ultima_rodada-01.mp3"
+  },
+  {
+    "id": "commentator.last-round.general.02",
+    "speaker": "commentator",
+    "event": "last-round",
+    "group": "general",
+    "text": "Opa! Hora da xepa! Tudo pela metade do preço!",
+    "audio": "audio/comentarista/ultima_rodada-02.mp3"
+  },
+  {
+    "id": "commentator.last-round.general.05",
+    "speaker": "commentator",
+    "event": "last-round",
+    "group": "general",
+    "text": "Tô roendo a unha... quer dizer, a pupunha!",
+    "audio": "audio/comentarista/ultima_rodada-05.mp3"
+  },
+  {
+    "id": "commentator.last-round.general.10",
+    "speaker": "commentator",
+    "event": "last-round",
+    "group": "general",
+    "text": "É agora, freguesia? Ou depois? Não! É agora!",
+    "audio": "audio/comentarista/ultima_rodada-10.mp3"
+  },
+  {
+    "id": "commentator.match-win.general.01",
+    "speaker": "commentator",
+    "event": "match-win",
+    "group": "general",
+    "text": "Êh, campeão! Hoje tem pastel pra todo mundo!",
+    "audio": "audio/comentarista/fim_vitoria-01.mp3"
+  },
+  {
+    "id": "commentator.match-win.general.03",
+    "speaker": "commentator",
+    "event": "match-win",
+    "group": "general",
+    "text": "Ai, vou pendurar sua foto na barraca!",
+    "audio": "audio/comentarista/fim_vitoria-03.mp3"
+  },
+  {
+    "id": "commentator.match-win.general.07",
+    "speaker": "commentator",
+    "event": "match-win",
+    "group": "general",
+    "text": "Parabéns, tô chorando igual quem corta cebola.",
+    "audio": "audio/comentarista/fim_vitoria-07.mp3"
+  },
+  {
+    "id": "commentator.match-win.general.10",
+    "speaker": "commentator",
+    "event": "match-win",
+    "group": "general",
+    "text": "Que craque! É o rei da salada! Salada, salada, salada!",
+    "audio": "audio/comentarista/fim_vitoria-10.mp3"
+  },
+  {
+    "id": "commentator.match-loss.general.01",
+    "speaker": "commentator",
+    "event": "match-loss",
+    "group": "general",
+    "text": "Não ganhou, mas eu me diverti à beça!",
+    "audio": "audio/comentarista/fim_derrota-01.mp3"
+  },
+  {
+    "id": "commentator.match-loss.general.02",
+    "speaker": "commentator",
+    "event": "match-loss",
+    "group": "general",
+    "text": "Boa semana, Agrião Bueno! Semana que vem tem feira de novo.",
+    "audio": "audio/comentarista/fim_derrota-02.mp3"
+  },
+  {
+    "id": "commentator.match-loss.general.03",
+    "speaker": "commentator",
+    "event": "match-loss",
+    "group": "general",
+    "text": "Perdeu, mas pelo menos saiu sabendo mais de PANC! PANC, PANC, PANC, PANC, PANC! Acho que estou ficando doido.",
+    "audio": "audio/comentarista/fim_derrota-03.mp3"
+  },
+  {
+    "id": "commentator.match-loss.general.05",
+    "speaker": "commentator",
+    "event": "match-loss",
+    "group": "general",
+    "text": "Bora de revanche, que eu trago o pastel! PAN, PAN, PAN, PANC!",
+    "audio": "audio/comentarista/fim_derrota-05.mp3"
+  },
+  {
+    "id": "commentator.match-draw.general.01",
+    "speaker": "commentator",
+    "event": "match-draw",
+    "group": "general",
+    "text": "Empatou! Então todo mundo ganha pastel e caldo de cana... mas não é por minha conta!",
+    "audio": "audio/comentarista/fim_empate-01.mp3"
+  },
+  {
+    "id": "commentator.match-draw.general.03",
+    "speaker": "commentator",
+    "event": "match-draw",
+    "group": "general",
+    "text": "Ih, vamos dividir o troféu igual divide melancia! PANC!",
+    "audio": "audio/comentarista/fim_empate-03.mp3"
+  },
+  {
+    "id": "commentator.match-draw.general.05",
+    "speaker": "commentator",
+    "event": "match-draw",
+    "group": "general",
+    "text": "Iguais até o final! Parecem gêmeos, que fofinho! PANC!",
+    "audio": "audio/comentarista/fim_empate-05.mp3"
+  },
+  {
+    "id": "commentator.match-draw.general.08",
+    "speaker": "commentator",
+    "event": "match-draw",
+    "group": "general",
+    "text": "Cada um leva metade da feira! PANC, PANC, PANC, PANC! Super PANCs!",
+    "audio": "audio/comentarista/fim_empate-08.mp3"
+  },
+  {
+    "id": "ticker.match-start.general.01",
+    "speaker": "ticker",
+    "event": "match-start",
+    "group": "general",
+    "text": "Partida iniciada. Cada banca recebe 16 cartas.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.match-start.general.02",
+    "speaker": "ticker",
+    "event": "match-start",
+    "group": "general",
+    "text": "Regulamento: vence a rodada o maior valor do atributo escolhido.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.match-start.general.03",
+    "speaker": "ticker",
+    "event": "match-start",
+    "group": "general",
+    "text": "Confirmado: {rival} assume a banca rival.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.match-start.general.04",
+    "speaker": "ticker",
+    "event": "match-start",
+    "group": "general",
+    "text": "Abertura oficial da feira. Cartas embaralhadas e conferidas.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.match-start.general.05",
+    "speaker": "ticker",
+    "event": "match-start",
+    "group": "general",
+    "text": "Aviso: cartas vencidas vão para a sacola de quem venceu.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.win.general.01",
+    "speaker": "ticker",
+    "event": "win",
+    "group": "general",
+    "text": "Confirmado: sua carta tem mais {attribute}.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.win.general.02",
+    "speaker": "ticker",
+    "event": "win",
+    "group": "general",
+    "text": "Laudo da balança: rodada sua em {attribute}.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.win.general.03",
+    "speaker": "ticker",
+    "event": "win",
+    "group": "general",
+    "text": "As duas cartas seguem para a sua sacola.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.win.general.04",
+    "speaker": "ticker",
+    "event": "win",
+    "group": "general",
+    "text": "Registro: {rival} perde uma carta nesta rodada.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.win.general.05",
+    "speaker": "ticker",
+    "event": "win",
+    "group": "general",
+    "text": "Ponto para você: maior valor de {attribute} na mesa.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.loss.general.01",
+    "speaker": "ticker",
+    "event": "loss",
+    "group": "general",
+    "text": "Confirmado: a carta de {rival} tem mais {attribute}.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.loss.general.02",
+    "speaker": "ticker",
+    "event": "loss",
+    "group": "general",
+    "text": "Laudo da balança: rodada de {rival} em {attribute}.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.loss.general.03",
+    "speaker": "ticker",
+    "event": "loss",
+    "group": "general",
+    "text": "As duas cartas seguem para a banca de {rival}.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.loss.general.04",
+    "speaker": "ticker",
+    "event": "loss",
+    "group": "general",
+    "text": "Registro: você perde uma carta nesta rodada.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.loss.general.05",
+    "speaker": "ticker",
+    "event": "loss",
+    "group": "general",
+    "text": "Orientação: compare os quatro atributos antes de escolher.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.draw.general.01",
+    "speaker": "ticker",
+    "event": "draw",
+    "group": "general",
+    "text": "Empate técnico em {attribute}. Cartas retidas na cesta.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.draw.general.02",
+    "speaker": "ticker",
+    "event": "draw",
+    "group": "general",
+    "text": "Valores idênticos. As cartas aguardam na cesta.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.draw.general.03",
+    "speaker": "ticker",
+    "event": "draw",
+    "group": "general",
+    "text": "Regulamento: quem vencer a próxima rodada leva a cesta.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.draw.general.04",
+    "speaker": "ticker",
+    "event": "draw",
+    "group": "general",
+    "text": "Cesta acumulada. A próxima rodada vale mais.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.draw.general.05",
+    "speaker": "ticker",
+    "event": "draw",
+    "group": "general",
+    "text": "Balança aferida: diferença zero em {attribute}.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.close-call.general.01",
+    "speaker": "ticker",
+    "event": "close-call",
+    "group": "general",
+    "text": "Diferença mínima registrada em {attribute}.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.close-call.general.02",
+    "speaker": "ticker",
+    "event": "close-call",
+    "group": "general",
+    "text": "Resultado apertado. Balança conferida duas vezes.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.close-call.general.03",
+    "speaker": "ticker",
+    "event": "close-call",
+    "group": "general",
+    "text": "Recontagem dispensada: vitória por margem estreita.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.close-call.general.04",
+    "speaker": "ticker",
+    "event": "close-call",
+    "group": "general",
+    "text": "Margem inferior a 10%. Resultado mantido.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.close-call.general.05",
+    "speaker": "ticker",
+    "event": "close-call",
+    "group": "general",
+    "text": "Checagem concluída: resultado confirmado em {attribute}.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.player-streak.general.01",
+    "speaker": "ticker",
+    "event": "player-streak",
+    "group": "general",
+    "text": "Atualização: {streak} vitórias seguidas suas.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.player-streak.general.02",
+    "speaker": "ticker",
+    "event": "player-streak",
+    "group": "general",
+    "text": "Sequência em curso: {streak} rodadas consecutivas.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.player-streak.general.03",
+    "speaker": "ticker",
+    "event": "player-streak",
+    "group": "general",
+    "text": "Estatística: você venceu as últimas {streak} rodadas.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.player-streak.general.04",
+    "speaker": "ticker",
+    "event": "player-streak",
+    "group": "general",
+    "text": "Alerta na banca de {rival}: {streak} derrotas seguidas.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.player-streak.general.05",
+    "speaker": "ticker",
+    "event": "player-streak",
+    "group": "general",
+    "text": "Recorde da tarde em andamento: {streak} seguidas.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.rival-streak.general.01",
+    "speaker": "ticker",
+    "event": "rival-streak",
+    "group": "general",
+    "text": "Atenção: {rival} vence {streak} rodadas seguidas.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.rival-streak.general.02",
+    "speaker": "ticker",
+    "event": "rival-streak",
+    "group": "general",
+    "text": "Sequência adversária: {streak} rodadas consecutivas.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.rival-streak.general.03",
+    "speaker": "ticker",
+    "event": "rival-streak",
+    "group": "general",
+    "text": "Orientação: procure o atributo mais forte da sua carta.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.rival-streak.general.04",
+    "speaker": "ticker",
+    "event": "rival-streak",
+    "group": "general",
+    "text": "Estatística: {rival} levou as últimas {streak} rodadas.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.rival-streak.general.05",
+    "speaker": "ticker",
+    "event": "rival-streak",
+    "group": "general",
+    "text": "Alerta: a banca de {rival} está em alta.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.basket.general.01",
+    "speaker": "ticker",
+    "event": "basket",
+    "group": "general",
+    "text": "Confirmado: {winner} leva {basket} cartas da cesta.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.basket.general.02",
+    "speaker": "ticker",
+    "event": "basket",
+    "group": "general",
+    "text": "Cesta esvaziada. {basket} cartas mudam de dono.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.basket.general.03",
+    "speaker": "ticker",
+    "event": "basket",
+    "group": "general",
+    "text": "Prêmio acumulado entregue: {basket} cartas extras.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.basket.general.04",
+    "speaker": "ticker",
+    "event": "basket",
+    "group": "general",
+    "text": "Regulamento cumprido: quem vence leva o acumulado.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.basket.general.05",
+    "speaker": "ticker",
+    "event": "basket",
+    "group": "general",
+    "text": "Atualização: a cesta do empate está vazia.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.player-super.general.01",
+    "speaker": "ticker",
+    "event": "player-super",
+    "group": "general",
+    "text": "Super PANC confirmada: Ora-pro-nóbis vence hortaliça comum.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.player-super.general.02",
+    "speaker": "ticker",
+    "event": "player-super",
+    "group": "general",
+    "text": "Regulamento: a Ora-pro-nóbis só perde para outra PANC.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.player-super.general.03",
+    "speaker": "ticker",
+    "event": "player-super",
+    "group": "general",
+    "text": "Carta especial em campo. O atributo não foi necessário.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.player-super.general.04",
+    "speaker": "ticker",
+    "event": "player-super",
+    "group": "general",
+    "text": "Registro oficial: Super PANC a seu favor.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.player-super.general.05",
+    "speaker": "ticker",
+    "event": "player-super",
+    "group": "general",
+    "text": "Plantão: a rainha das PANCs está na sua mão.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.rival-super.general.01",
+    "speaker": "ticker",
+    "event": "rival-super",
+    "group": "general",
+    "text": "Super PANC de {rival}: Ora-pro-nóbis vence hortaliça comum.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.rival-super.general.02",
+    "speaker": "ticker",
+    "event": "rival-super",
+    "group": "general",
+    "text": "Lembrete: só uma PANC pode derrotar a Ora-pro-nóbis.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.rival-super.general.03",
+    "speaker": "ticker",
+    "event": "rival-super",
+    "group": "general",
+    "text": "Registro oficial: Super PANC a favor de {rival}.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.rival-super.general.04",
+    "speaker": "ticker",
+    "event": "rival-super",
+    "group": "general",
+    "text": "Carta especial em campo. Nenhum atributo era páreo.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.rival-super.general.05",
+    "speaker": "ticker",
+    "event": "rival-super",
+    "group": "general",
+    "text": "Nota técnica: hortaliça comum não enfrenta a Super PANC.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.last-round.general.01",
+    "speaker": "ticker",
+    "event": "last-round",
+    "group": "general",
+    "text": "Atenção: última rodada. Em seguida, contagem das cartas.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.last-round.general.02",
+    "speaker": "ticker",
+    "event": "last-round",
+    "group": "general",
+    "text": "Aviso da organização: não haverá prorrogação.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.last-round.general.03",
+    "speaker": "ticker",
+    "event": "last-round",
+    "group": "general",
+    "text": "Rodada final. Cartas na cesta não entram na contagem.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.last-round.general.04",
+    "speaker": "ticker",
+    "event": "last-round",
+    "group": "general",
+    "text": "Última chamada: o resultado sai ao fim desta rodada.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.last-round.general.05",
+    "speaker": "ticker",
+    "event": "last-round",
+    "group": "general",
+    "text": "Encerramento próximo. Vence quem tiver mais cartas na mão.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.match-win.general.01",
+    "speaker": "ticker",
+    "event": "match-win",
+    "group": "general",
+    "text": "Resultado oficial: vitória sua, {playerCards} cartas a {rivalCards}.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.match-win.general.02",
+    "speaker": "ticker",
+    "event": "match-win",
+    "group": "general",
+    "text": "Encerramento: você é campeão da feira.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.match-win.general.03",
+    "speaker": "ticker",
+    "event": "match-win",
+    "group": "general",
+    "text": "Súmula homologada. Vitória confirmada.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.match-win.general.04",
+    "speaker": "ticker",
+    "event": "match-win",
+    "group": "general",
+    "text": "Fim da transmissão: título para a sua banca.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.match-loss.general.01",
+    "speaker": "ticker",
+    "event": "match-loss",
+    "group": "general",
+    "text": "Resultado oficial: {rival} vence, {rivalCards} cartas a {playerCards}.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.match-loss.general.02",
+    "speaker": "ticker",
+    "event": "match-loss",
+    "group": "general",
+    "text": "Encerramento: título para a banca de {rival}.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.match-loss.general.03",
+    "speaker": "ticker",
+    "event": "match-loss",
+    "group": "general",
+    "text": "Súmula homologada. Revanche disponível.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.match-loss.general.04",
+    "speaker": "ticker",
+    "event": "match-loss",
+    "group": "general",
+    "text": "Fim da transmissão. A feira reabre na revanche.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.match-draw.general.01",
+    "speaker": "ticker",
+    "event": "match-draw",
+    "group": "general",
+    "text": "Resultado oficial: empate, {playerCards} cartas a {rivalCards}.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.match-draw.general.02",
+    "speaker": "ticker",
+    "event": "match-draw",
+    "group": "general",
+    "text": "Encerramento: título dividido entre as bancas.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.match-draw.general.03",
+    "speaker": "ticker",
+    "event": "match-draw",
+    "group": "general",
+    "text": "Súmula homologada. Nenhum vencedor declarado.",
+    "audio": ""
+  },
+  {
+    "id": "ticker.match-draw.general.04",
+    "speaker": "ticker",
+    "event": "match-draw",
+    "group": "general",
+    "text": "Fim da transmissão. Desempate só na revanche.",
+    "audio": ""
+  },
+  {
+    "id": "seu-ze.neutral.ahead.01",
+    "speaker": "seu-ze",
+    "event": "neutral",
+    "group": "ahead",
+    "text": "Pode escolher, freguês. Tô tranquilo.",
+    "audio": "audio/falas/seu-ze/neutro-folga-01.mp3"
+  },
+  {
+    "id": "seu-ze.neutral.ahead.06",
+    "speaker": "seu-ze",
+    "event": "neutral",
+    "group": "ahead",
+    "text": "Relaxa, ninguém vai rir. Muito.",
+    "audio": "audio/falas/seu-ze/neutro-folga-06.mp3"
+  },
+  {
+    "id": "seu-ze.neutral.even.09",
+    "speaker": "seu-ze",
+    "event": "neutral",
+    "group": "even",
+    "text": "Tá parelho, hein? Gostei.",
+    "audio": "audio/falas/seu-ze/neutro-parelho-09.mp3"
+  },
+  {
+    "id": "seu-ze.neutral.even.11",
+    "speaker": "seu-ze",
+    "event": "neutral",
+    "group": "even",
+    "text": "Escolhe bem, que eu tô na cola.",
+    "audio": "audio/falas/seu-ze/neutro-parelho-11.mp3"
+  },
+  {
+    "id": "seu-ze.neutral.behind.16",
+    "speaker": "seu-ze",
+    "event": "neutral",
+    "group": "behind",
+    "text": "Tô só esquentando, viu?",
+    "audio": "audio/falas/seu-ze/neutro-aperto-16.mp3"
+  },
+  {
+    "id": "seu-ze.neutral.behind.17",
+    "speaker": "seu-ze",
+    "event": "neutral",
+    "group": "behind",
+    "text": "Isso aqui ainda vira. Confia.",
+    "audio": "audio/falas/seu-ze/neutro-aperto-17.mp3"
+  },
+  {
+    "id": "seu-ze.thinking.ahead.03",
+    "speaker": "seu-ze",
+    "event": "thinking",
+    "group": "ahead",
+    "text": "Uni, duni, tê… essa aqui.",
+    "audio": "audio/falas/seu-ze/pensando-folga-03.mp3"
+  },
+  {
+    "id": "seu-ze.thinking.ahead.06",
+    "speaker": "seu-ze",
+    "event": "thinking",
+    "group": "ahead",
+    "text": "Com essa vantagem, escolho até dormindo.",
+    "audio": "audio/falas/seu-ze/pensando-folga-06.mp3"
+  },
+  {
+    "id": "seu-ze.thinking.even.10",
+    "speaker": "seu-ze",
+    "event": "thinking",
+    "group": "even",
+    "text": "Proteína? Fibra? Sei lá, vai essa.",
+    "audio": "audio/falas/seu-ze/pensando-parelho-10.mp3"
+  },
+  {
+    "id": "seu-ze.thinking.even.11",
+    "speaker": "seu-ze",
+    "event": "thinking",
+    "group": "even",
+    "text": "Malandro não pensa, malandro sente.",
+    "audio": "audio/falas/seu-ze/pensando-parelho-11.mp3"
+  },
+  {
+    "id": "seu-ze.thinking.behind.16",
+    "speaker": "seu-ze",
+    "event": "thinking",
+    "group": "behind",
+    "text": "Pensa, Zé, pensa!",
+    "audio": "audio/falas/seu-ze/pensando-aperto-16.mp3"
+  },
+  {
+    "id": "seu-ze.thinking.behind.18",
+    "speaker": "seu-ze",
+    "event": "thinking",
+    "group": "behind",
+    "text": "Hora de tirar coelho do chapéu.",
+    "audio": "audio/falas/seu-ze/pensando-aperto-18.mp3"
+  },
+  {
+    "id": "seu-ze.celebrating.ahead.01",
+    "speaker": "seu-ze",
+    "event": "celebrating",
+    "group": "ahead",
+    "text": "Mais uma pra sacola!",
+    "audio": "audio/falas/seu-ze/comemorando-folga-01.mp3"
+  },
+  {
+    "id": "seu-ze.celebrating.ahead.03",
+    "speaker": "seu-ze",
+    "event": "celebrating",
+    "group": "ahead",
+    "text": "Quer um desconto na próxima?",
+    "audio": "audio/falas/seu-ze/comemorando-folga-03.mp3"
+  },
+  {
+    "id": "seu-ze.celebrating.even.09",
+    "speaker": "seu-ze",
+    "event": "celebrating",
+    "group": "even",
+    "text": "Viu só? Faro não falha.",
+    "audio": "audio/falas/seu-ze/comemorando-parelho-09.mp3"
+  },
+  {
+    "id": "seu-ze.celebrating.even.11",
+    "speaker": "seu-ze",
+    "event": "celebrating",
+    "group": "even",
+    "text": "É assim que se faz, parceiro!",
+    "audio": "audio/falas/seu-ze/comemorando-parelho-11.mp3"
+  },
+  {
+    "id": "seu-ze.celebrating.behind.15",
+    "speaker": "seu-ze",
+    "event": "celebrating",
+    "group": "behind",
+    "text": "Ainda tô vivo, freguês!",
+    "audio": "audio/falas/seu-ze/comemorando-aperto-15.mp3"
+  },
+  {
+    "id": "seu-ze.celebrating.behind.16",
+    "speaker": "seu-ze",
+    "event": "celebrating",
+    "group": "behind",
+    "text": "Falei que ia virar, não falei?",
+    "audio": "audio/falas/seu-ze/comemorando-aperto-16.mp3"
+  },
+  {
+    "id": "seu-ze.frustrated.ahead.02",
+    "speaker": "seu-ze",
+    "event": "frustrated",
+    "group": "ahead",
+    "text": "Foi caridade. Feira solidária.",
+    "audio": "audio/falas/seu-ze/frustrado-folga-02.mp3"
+  },
+  {
+    "id": "seu-ze.frustrated.ahead.05",
+    "speaker": "seu-ze",
+    "event": "frustrated",
+    "group": "ahead",
+    "text": "Distraí. Tava contando as minhas.",
+    "audio": "audio/falas/seu-ze/frustrado-folga-05.mp3"
+  },
+  {
+    "id": "seu-ze.frustrated.even.08",
+    "speaker": "seu-ze",
+    "event": "frustrated",
+    "group": "even",
+    "text": "Ih, essa doeu.",
+    "audio": "audio/falas/seu-ze/frustrado-parelho-08.mp3"
+  },
+  {
+    "id": "seu-ze.frustrated.even.10",
+    "speaker": "seu-ze",
+    "event": "frustrated",
+    "group": "even",
+    "text": "Foi o vento. Juro que foi o vento.",
+    "audio": "audio/falas/seu-ze/frustrado-parelho-10.mp3"
+  },
+  {
+    "id": "seu-ze.frustrated.behind.16",
+    "speaker": "seu-ze",
+    "event": "frustrated",
+    "group": "behind",
+    "text": "Ai… hoje não é meu dia.",
+    "audio": "audio/falas/seu-ze/frustrado-aperto-16.mp3"
+  },
+  {
+    "id": "seu-ze.frustrated.behind.18",
+    "speaker": "seu-ze",
+    "event": "frustrated",
+    "group": "behind",
+    "text": "Vou ter que fechar a barraca mais cedo.",
+    "audio": "audio/falas/seu-ze/frustrado-aperto-18.mp3"
+  },
+  {
+    "id": "dona-cida.neutral.ahead.01",
+    "speaker": "dona-cida",
+    "event": "neutral",
+    "group": "ahead",
+    "text": "Sua vez, meu bem. Sem pressa.",
+    "audio": "audio/falas/dona-cida/neutro-folga-01.mp3"
+  },
+  {
+    "id": "dona-cida.neutral.ahead.03",
+    "speaker": "dona-cida",
+    "event": "neutral",
+    "group": "ahead",
+    "text": "Trinta anos de feira, querido.",
+    "audio": "audio/falas/dona-cida/neutro-folga-03.mp3"
+  },
+  {
+    "id": "dona-cida.neutral.even.10",
+    "speaker": "dona-cida",
+    "event": "neutral",
+    "group": "even",
+    "text": "Vamos ver se você sabe escolher.",
+    "audio": "audio/falas/dona-cida/neutro-parelho-10.mp3"
+  },
+  {
+    "id": "dona-cida.neutral.even.12",
+    "speaker": "dona-cida",
+    "event": "neutral",
+    "group": "even",
+    "text": "Escolhe bem. Eu não perdoo.",
+    "audio": "audio/falas/dona-cida/neutro-parelho-12.mp3"
+  },
+  {
+    "id": "dona-cida.neutral.behind.14",
+    "speaker": "dona-cida",
+    "event": "neutral",
+    "group": "behind",
+    "text": "Hum. Você anda estudando, é?",
+    "audio": "audio/falas/dona-cida/neutro-aperto-14.mp3"
+  },
+  {
+    "id": "dona-cida.neutral.behind.18",
+    "speaker": "dona-cida",
+    "event": "neutral",
+    "group": "behind",
+    "text": "Paciência é tempero, meu bem.",
+    "audio": "audio/falas/dona-cida/neutro-aperto-18.mp3"
+  },
+  {
+    "id": "dona-cida.thinking.ahead.01",
+    "speaker": "dona-cida",
+    "event": "thinking",
+    "group": "ahead",
+    "text": "Deixa eu fazer a conta…",
+    "audio": "audio/falas/dona-cida/pensando-folga-01.mp3"
+  },
+  {
+    "id": "dona-cida.thinking.ahead.07",
+    "speaker": "dona-cida",
+    "event": "thinking",
+    "group": "ahead",
+    "text": "Deixa eu ajeitar os óculos…",
+    "audio": "audio/falas/dona-cida/pensando-folga-07.mp3"
+  },
+  {
+    "id": "dona-cida.thinking.even.09",
+    "speaker": "dona-cida",
+    "event": "thinking",
+    "group": "even",
+    "text": "Cada grama conta.",
+    "audio": "audio/falas/dona-cida/pensando-parelho-09.mp3"
+  },
+  {
+    "id": "dona-cida.thinking.even.12",
+    "speaker": "dona-cida",
+    "event": "thinking",
+    "group": "even",
+    "text": "Conta de cabeça, igual no troco.",
+    "audio": "audio/falas/dona-cida/pensando-parelho-12.mp3"
+  },
+  {
+    "id": "dona-cida.thinking.behind.14",
+    "speaker": "dona-cida",
+    "event": "thinking",
+    "group": "behind",
+    "text": "Agora não posso errar.",
+    "audio": "audio/falas/dona-cida/pensando-aperto-14.mp3"
+  },
+  {
+    "id": "dona-cida.thinking.behind.19",
+    "speaker": "dona-cida",
+    "event": "thinking",
+    "group": "behind",
+    "text": "Silêncio. Tô calculando.",
+    "audio": "audio/falas/dona-cida/pensando-aperto-19.mp3"
+  },
+  {
+    "id": "dona-cida.celebrating.ahead.01",
+    "speaker": "dona-cida",
+    "event": "celebrating",
+    "group": "ahead",
+    "text": "Como eu disse: número não mente.",
+    "audio": "audio/falas/dona-cida/comemorando-folga-01.mp3"
+  },
+  {
+    "id": "dona-cida.celebrating.ahead.04",
+    "speaker": "dona-cida",
+    "event": "celebrating",
+    "group": "ahead",
+    "text": "Quer que eu embrulhe pra viagem?",
+    "audio": "audio/falas/dona-cida/comemorando-folga-04.mp3"
+  },
+  {
+    "id": "dona-cida.celebrating.even.09",
+    "speaker": "dona-cida",
+    "event": "celebrating",
+    "group": "even",
+    "text": "Viu? Fiz a conta certinha.",
+    "audio": "audio/falas/dona-cida/comemorando-parelho-09.mp3"
+  },
+  {
+    "id": "dona-cida.celebrating.even.11",
+    "speaker": "dona-cida",
+    "event": "celebrating",
+    "group": "even",
+    "text": "Na feira, quem sabe, sabe.",
+    "audio": "audio/falas/dona-cida/comemorando-parelho-11.mp3"
+  },
+  {
+    "id": "dona-cida.celebrating.behind.16",
+    "speaker": "dona-cida",
+    "event": "celebrating",
+    "group": "behind",
+    "text": "Não me dê como derrotada.",
+    "audio": "audio/falas/dona-cida/comemorando-aperto-16.mp3"
+  },
+  {
+    "id": "dona-cida.celebrating.behind.20",
+    "speaker": "dona-cida",
+    "event": "celebrating",
+    "group": "behind",
+    "text": "Raposa velha ainda morde.",
+    "audio": "audio/falas/dona-cida/comemorando-aperto-20.mp3"
+  },
+  {
+    "id": "dona-cida.frustrated.ahead.02",
+    "speaker": "dona-cida",
+    "event": "frustrated",
+    "group": "ahead",
+    "text": "Uma não faz feira.",
+    "audio": "audio/falas/dona-cida/frustrado-folga-02.mp3"
+  },
+  {
+    "id": "dona-cida.frustrated.ahead.03",
+    "speaker": "dona-cida",
+    "event": "frustrated",
+    "group": "ahead",
+    "text": "Pode ficar. Tenho muitas.",
+    "audio": "audio/falas/dona-cida/frustrado-folga-03.mp3"
+  },
+  {
+    "id": "dona-cida.frustrated.even.09",
+    "speaker": "dona-cida",
+    "event": "frustrated",
+    "group": "even",
+    "text": "Fiz a conta errada? Eu?",
+    "audio": "audio/falas/dona-cida/frustrado-parelho-09.mp3"
+  },
+  {
+    "id": "dona-cida.frustrated.even.11",
+    "speaker": "dona-cida",
+    "event": "frustrated",
+    "group": "even",
+    "text": "Bem jogado. Mas não se acostume.",
+    "audio": "audio/falas/dona-cida/frustrado-parelho-11.mp3"
+  },
+  {
+    "id": "dona-cida.frustrated.behind.14",
+    "speaker": "dona-cida",
+    "event": "frustrated",
+    "group": "behind",
+    "text": "Trinta anos de feira pra isso…",
+    "audio": "audio/falas/dona-cida/frustrado-aperto-14.mp3"
+  },
+  {
+    "id": "dona-cida.frustrated.behind.19",
+    "speaker": "dona-cida",
+    "event": "frustrated",
+    "group": "behind",
+    "text": "Meus óculos devem tá sujos.",
+    "audio": "audio/falas/dona-cida/frustrado-aperto-19.mp3"
+  }
+]

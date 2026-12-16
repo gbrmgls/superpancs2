@@ -1,0 +1,32 @@
+[
+  {
+    "id": "seu-ze",
+    "name": "Seu Zé",
+    "possessive": "do Seu Zé",
+    "pronoun": "ele",
+    "turnName": "Vez dele",
+    "level": "easy",
+    "levelName": "Fácil",
+    "images": {
+      "neutral": "img/rivals/seu-ze-neutral.svg",
+      "thinking": "img/rivals/seu-ze-thinking.svg",
+      "celebrating": "img/rivals/seu-ze-celebrating.svg",
+      "frustrated": "img/rivals/seu-ze-frustrated.svg"
+    }
+  },
+  {
+    "id": "dona-cida",
+    "name": "Dona Cida",
+    "possessive": "da Dona Cida",
+    "pronoun": "ela",
+    "turnName": "Vez dela",
+    "level": "hard",
+    "levelName": "Difícil",
+    "images": {
+      "neutral": "img/rivals/dona-cida-neutral.svg",
+      "thinking": "img/rivals/dona-cida-thinking.svg",
+      "celebrating": "img/rivals/dona-cida-celebrating.svg",
+      "frustrated": "img/rivals/dona-cida-frustrated.svg"
+    }
+  }
+]

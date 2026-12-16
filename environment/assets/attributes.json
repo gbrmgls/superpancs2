@@ -1,0 +1,34 @@
+[
+  {
+    "id": "protein",
+    "name": "Proteína",
+    "label": "Proteína",
+    "unit": "g/100g",
+    "shortUnit": "g",
+    "gain": "de proteína"
+  },
+  {
+    "id": "carbohydrate",
+    "name": "Carboidrato",
+    "label": "Carboidrato",
+    "unit": "g/100g",
+    "shortUnit": "g",
+    "gain": "de carboidrato"
+  },
+  {
+    "id": "fiber",
+    "name": "Fibras",
+    "label": "Fibras",
+    "unit": "g/100g",
+    "shortUnit": "g",
+    "gain": "de fibra"
+  },
+  {
+    "id": "calories",
+    "name": "Calorias gastas",
+    "label": "Calorias",
+    "unit": "kcal/h",
+    "shortUnit": "kcal/h",
+    "gain": "gastas"
+  }
+]

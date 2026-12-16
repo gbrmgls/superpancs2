@@ -1,0 +1,642 @@
+[
+  {
+    "id": "1",
+    "name": "Couve",
+    "sport": "Jiu-Jitsu",
+    "type": "common",
+    "super": false,
+    "trivia": "Refogada no alho, é a companheira clássica da feijoada.",
+    "images": {
+      "front": "img/cards/1.webp",
+      "blank": "img/cards-blank/1.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/1.webp"
+    },
+    "values": {
+      "protein": 2.87,
+      "carbohydrate": 4.33,
+      "fiber": 3.12,
+      "calories": 850
+    }
+  },
+  {
+    "id": "2",
+    "name": "Alface",
+    "sport": "Basquete",
+    "type": "common",
+    "super": false,
+    "trivia": "É quase toda feita de água: cerca de 95% da folha.",
+    "images": {
+      "front": "img/cards/2.webp",
+      "blank": "img/cards-blank/2.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/2.webp"
+    },
+    "values": {
+      "protein": 1.08,
+      "carbohydrate": 1.79,
+      "fiber": 1.87,
+      "calories": 600
+    }
+  },
+  {
+    "id": "3",
+    "name": "Abobrinha",
+    "sport": "Natação",
+    "type": "common",
+    "super": false,
+    "trivia": "É da mesma família da abóbora, do pepino e da melancia.",
+    "images": {
+      "front": "img/cards/3.webp",
+      "blank": "img/cards-blank/3.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/3.webp"
+    },
+    "values": {
+      "protein": 1.01,
+      "carbohydrate": 3.71,
+      "fiber": 1.28,
+      "calories": 600
+    }
+  },
+  {
+    "id": "4",
+    "name": "Chicória",
+    "sport": "Capoeira",
+    "type": "common",
+    "super": false,
+    "trivia": "Prima da alface, tem folhas mais firmes e um amargor leve.",
+    "images": {
+      "front": "img/cards/4.webp",
+      "blank": "img/cards-blank/4.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/4.webp"
+    },
+    "values": {
+      "protein": 1.14,
+      "carbohydrate": 2.76,
+      "fiber": 2.2,
+      "calories": 600
+    }
+  },
+  {
+    "id": "5",
+    "name": "Rúcula",
+    "sport": "Futebol",
+    "type": "common",
+    "super": false,
+    "trivia": "O gosto picante vem de família: é parente da mostarda e do repolho.",
+    "images": {
+      "front": "img/cards/5.webp",
+      "blank": "img/cards-blank/5.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/5.webp"
+    },
+    "values": {
+      "protein": 2.48,
+      "carbohydrate": 2.73,
+      "fiber": 3.44,
+      "calories": 325
+    }
+  },
+  {
+    "id": "6",
+    "name": "Brócolis",
+    "sport": "Handebol",
+    "type": "common",
+    "super": false,
+    "trivia": "A parte que a gente come são flores que ainda não abriram.",
+    "images": {
+      "front": "img/cards/6.webp",
+      "blank": "img/cards-blank/6.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/6.webp"
+    },
+    "values": {
+      "protein": 4.14,
+      "carbohydrate": 4.99,
+      "fiber": 3.04,
+      "calories": 750
+    }
+  },
+  {
+    "id": "7",
+    "name": "Cebolinha",
+    "sport": "Zumba",
+    "type": "common",
+    "super": false,
+    "trivia": "Junto com a salsa, forma o famoso cheiro-verde.",
+    "images": {
+      "front": "img/cards/7.webp",
+      "blank": "img/cards-blank/7.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/7.webp"
+    },
+    "values": {
+      "protein": 1.66,
+      "carbohydrate": 3.55,
+      "fiber": 2.39,
+      "calories": 850
+    }
+  },
+  {
+    "id": "8",
+    "name": "Quiabo",
+    "sport": "Vôlei",
+    "type": "common",
+    "super": false,
+    "trivia": "É o ingrediente principal do caruru baiano e do frango com quiabo mineiro.",
+    "images": {
+      "front": "img/cards/8.webp",
+      "blank": "img/cards-blank/8.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/8.webp"
+    },
+    "values": {
+      "protein": 1.77,
+      "carbohydrate": 6.52,
+      "fiber": 4.08,
+      "calories": 275
+    }
+  },
+  {
+    "id": "9",
+    "name": "Espinafre",
+    "sport": "Yoga",
+    "type": "common",
+    "super": false,
+    "trivia": "Ficou famoso com o marinheiro Popeye, que ganhava força comendo espinafre.",
+    "images": {
+      "front": "img/cards/9.webp",
+      "blank": "img/cards-blank/9.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/9.webp"
+    },
+    "values": {
+      "protein": 2.24,
+      "carbohydrate": 4.17,
+      "fiber": 3.83,
+      "calories": 300
+    }
+  },
+  {
+    "id": "10",
+    "name": "Pimentão",
+    "sport": "Boxe",
+    "type": "common",
+    "super": false,
+    "trivia": "Verde, amarelo e vermelho podem ser o mesmo pimentão em fases diferentes de amadurecimento.",
+    "images": {
+      "front": "img/cards/10.webp",
+      "blank": "img/cards-blank/10.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/10.webp"
+    },
+    "values": {
+      "protein": 1.04,
+      "carbohydrate": 5.47,
+      "fiber": 1.59,
+      "calories": 600
+    }
+  },
+  {
+    "id": "11",
+    "name": "Tomate",
+    "sport": "Musculação",
+    "type": "common",
+    "super": false,
+    "trivia": "Para a botânica, o tomate é uma fruta. Ele veio das montanhas dos Andes.",
+    "images": {
+      "front": "img/cards/11.webp",
+      "blank": "img/cards-blank/11.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/11.webp"
+    },
+    "values": {
+      "protein": 1.04,
+      "carbohydrate": 3.82,
+      "fiber": 1.6,
+      "calories": 300
+    }
+  },
+  {
+    "id": "12",
+    "name": "Agrião",
+    "sport": "Muay Thai",
+    "type": "common",
+    "super": false,
+    "trivia": "Gosta de água: cresce bem na beira de riachos e em terrenos alagados.",
+    "images": {
+      "front": "img/cards/12.webp",
+      "blank": "img/cards-blank/12.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/12.webp"
+    },
+    "values": {
+      "protein": 3.17,
+      "carbohydrate": 2.58,
+      "fiber": 1.98,
+      "calories": 750
+    }
+  },
+  {
+    "id": "13",
+    "name": "Repolho",
+    "sport": "Kickboxing",
+    "type": "common",
+    "super": false,
+    "trivia": "Picado e fermentado, vira chucrute.",
+    "images": {
+      "front": "img/cards/13.webp",
+      "blank": "img/cards-blank/13.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/13.webp"
+    },
+    "values": {
+      "protein": 1.12,
+      "carbohydrate": 4.42,
+      "fiber": 1.92,
+      "calories": 750
+    }
+  },
+  {
+    "id": "14",
+    "name": "Pepino",
+    "sport": "Funcional",
+    "type": "common",
+    "super": false,
+    "trivia": "Os picles mais famosos do mundo são pepinos em conserva.",
+    "images": {
+      "front": "img/cards/14.webp",
+      "blank": "img/cards-blank/14.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/14.webp"
+    },
+    "values": {
+      "protein": 0.7,
+      "carbohydrate": 2.24,
+      "fiber": 1.04,
+      "calories": 700
+    }
+  },
+  {
+    "id": "15",
+    "name": "Salsa",
+    "sport": "Judô",
+    "type": "common",
+    "super": false,
+    "trivia": "Também chamada de salsinha, é uma das ervas mais usadas na cozinha brasileira.",
+    "images": {
+      "front": "img/cards/15.webp",
+      "blank": "img/cards-blank/15.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/15.webp"
+    },
+    "values": {
+      "protein": 3.91,
+      "carbohydrate": 8.14,
+      "fiber": 2.91,
+      "calories": 750
+    }
+  },
+  {
+    "id": "16",
+    "name": "Chuchu",
+    "sport": "Pilates",
+    "type": "common",
+    "super": false,
+    "trivia": "É uma trepadeira: uma só planta se espalha pelo muro e dá muitos chuchus.",
+    "images": {
+      "front": "img/cards/16.webp",
+      "blank": "img/cards-blank/16.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/16.webp"
+    },
+    "values": {
+      "protein": 0.89,
+      "carbohydrate": 4.17,
+      "fiber": 1.14,
+      "calories": 250
+    }
+  },
+  {
+    "id": "17",
+    "name": "Caruru",
+    "sport": "Funcional",
+    "type": "panc",
+    "super": false,
+    "trivia": "Apesar do nome, o prato baiano caruru é feito com quiabo. A planta é parente do amaranto.",
+    "images": {
+      "front": "img/cards/17.webp",
+      "blank": "img/cards-blank/17.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/17.webp"
+    },
+    "values": {
+      "protein": 5.58,
+      "carbohydrate": 6.31,
+      "fiber": 7.38,
+      "calories": 700
+    }
+  },
+  {
+    "id": "18",
+    "name": "Serralha",
+    "sport": "Boxe",
+    "type": "panc",
+    "super": false,
+    "trivia": "Quando a folha é quebrada, solta um líquido branco, parecido com leite.",
+    "images": {
+      "front": "img/cards/18.webp",
+      "blank": "img/cards-blank/18.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/18.webp"
+    },
+    "values": {
+      "protein": 3.57,
+      "carbohydrate": 2.42,
+      "fiber": 4.34,
+      "calories": 600
+    }
+  },
+  {
+    "id": "19",
+    "name": "Dente-de-leão",
+    "sport": "Basquete",
+    "type": "panc",
+    "super": false,
+    "trivia": "Suas sementes viajam com o vento, presas a paraquedas fofinhos.",
+    "images": {
+      "front": "img/cards/19.webp",
+      "blank": "img/cards-blank/19.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/19.webp"
+    },
+    "values": {
+      "protein": 4.5,
+      "carbohydrate": 2.15,
+      "fiber": 1.72,
+      "calories": 600
+    }
+  },
+  {
+    "id": "20",
+    "name": "Almeirão-roxo",
+    "sport": "Futebol",
+    "type": "panc",
+    "super": false,
+    "trivia": "É parente da alface, mas tem um gosto amarguinho e costuma ir para a panela.",
+    "images": {
+      "front": "img/cards/20.webp",
+      "blank": "img/cards-blank/20.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/20.webp"
+    },
+    "values": {
+      "protein": 1.73,
+      "carbohydrate": 4.5,
+      "fiber": 3.4,
+      "calories": 325
+    }
+  },
+  {
+    "id": "21",
+    "name": "Peixinho-da-horta",
+    "sport": "Zumba",
+    "type": "panc",
+    "super": false,
+    "trivia": "Empanada e frita, a folha aveludada lembra peixe frito. Daí o nome.",
+    "images": {
+      "front": "img/cards/21.webp",
+      "blank": "img/cards-blank/21.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/21.webp"
+    },
+    "values": {
+      "protein": 4.14,
+      "carbohydrate": 4.23,
+      "fiber": 13.21,
+      "calories": 450
+    }
+  },
+  {
+    "id": "22",
+    "name": "Maria-gorda",
+    "sport": "Kickboxing",
+    "type": "panc",
+    "super": false,
+    "trivia": "Tem folhas carnudas e suculentas, boas cruas na salada ou refogadas.",
+    "images": {
+      "front": "img/cards/22.webp",
+      "blank": "img/cards-blank/22.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/22.webp"
+    },
+    "values": {
+      "protein": 3.7,
+      "carbohydrate": 2.94,
+      "fiber": 0.9,
+      "calories": 750
+    }
+  },
+  {
+    "id": "23",
+    "name": "Beldroega",
+    "sport": "Capoeira",
+    "type": "panc",
+    "super": false,
+    "trivia": "Nasce sozinha no meio da horta e é uma das folhas mais ricas em ômega-3.",
+    "images": {
+      "front": "img/cards/23.webp",
+      "blank": "img/cards-blank/23.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/23.webp"
+    },
+    "values": {
+      "protein": 1.27,
+      "carbohydrate": 1.83,
+      "fiber": 2.76,
+      "calories": 600
+    }
+  },
+  {
+    "id": "24",
+    "name": "Ora-pro-nóbis",
+    "sport": "Musculação",
+    "type": "panc",
+    "super": true,
+    "trivia": "É um cacto com folhas! Tem tanta proteína que ganhou o apelido de \"carne de pobre\".",
+    "images": {
+      "front": "img/cards/24.webp",
+      "blank": "img/cards-blank/24.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/24.webp"
+    },
+    "values": {
+      "protein": 2.1,
+      "carbohydrate": 2.65,
+      "fiber": 3.88,
+      "calories": 300
+    }
+  },
+  {
+    "id": "25",
+    "name": "Capuchinha",
+    "sport": "Vôlei",
+    "type": "panc",
+    "super": false,
+    "trivia": "As flores coloridas são comestíveis e têm um sabor picante, parecido com o do agrião.",
+    "images": {
+      "front": "img/cards/25.webp",
+      "blank": "img/cards-blank/25.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/25.webp"
+    },
+    "values": {
+      "protein": 5,
+      "carbohydrate": 5.17,
+      "fiber": 4.46,
+      "calories": 275
+    }
+  },
+  {
+    "id": "26",
+    "name": "Bertalha",
+    "sport": "Natação",
+    "type": "panc",
+    "super": false,
+    "trivia": "Trepadeira de folhas macias, é tradicional no Rio de Janeiro refogada com ovo.",
+    "images": {
+      "front": "img/cards/26.webp",
+      "blank": "img/cards-blank/26.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/26.webp"
+    },
+    "values": {
+      "protein": 2.01,
+      "carbohydrate": 1.31,
+      "fiber": 2.02,
+      "calories": 600
+    }
+  },
+  {
+    "id": "27",
+    "name": "Major-gomes",
+    "sport": "Handebol",
+    "type": "panc",
+    "super": false,
+    "trivia": "Suas folhas suculentas podem substituir o espinafre em muitas receitas.",
+    "images": {
+      "front": "img/cards/27.webp",
+      "blank": "img/cards-blank/27.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/27.webp"
+    },
+    "values": {
+      "protein": 1.04,
+      "carbohydrate": 2.28,
+      "fiber": 1.48,
+      "calories": 750
+    }
+  },
+  {
+    "id": "28",
+    "name": "Taioba",
+    "sport": "Judô",
+    "type": "panc",
+    "super": false,
+    "trivia": "Atenção: as folhas só podem ser comidas bem cozidas. Cruas, irritam a boca e a garganta.",
+    "images": {
+      "front": "img/cards/28.webp",
+      "blank": "img/cards-blank/28.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/28.webp"
+    },
+    "values": {
+      "protein": 3.05,
+      "carbohydrate": 4.12,
+      "fiber": 3.89,
+      "calories": 750
+    }
+  },
+  {
+    "id": "29",
+    "name": "Jambu",
+    "sport": "Jiu-Jitsu",
+    "type": "panc",
+    "super": false,
+    "trivia": "Deixa a boca tremendo e dormente! É estrela do tacacá e do pato no tucupi, no Pará.",
+    "images": {
+      "front": "img/cards/29.webp",
+      "blank": "img/cards-blank/29.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/29.webp"
+    },
+    "values": {
+      "protein": 3.85,
+      "carbohydrate": 4.37,
+      "fiber": 6.53,
+      "calories": 850
+    }
+  },
+  {
+    "id": "30",
+    "name": "Vinagreira",
+    "sport": "Muay Thai",
+    "type": "panc",
+    "super": false,
+    "trivia": "É a base do arroz de cuxá, prato típico do Maranhão.",
+    "images": {
+      "front": "img/cards/30.webp",
+      "blank": "img/cards-blank/30.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/30.webp"
+    },
+    "values": {
+      "protein": 3.97,
+      "carbohydrate": 6.94,
+      "fiber": 5.3,
+      "calories": 750
+    }
+  },
+  {
+    "id": "31",
+    "name": "Azedinha",
+    "sport": "Pilates",
+    "type": "panc",
+    "super": false,
+    "trivia": "O nome não engana: tem um gosto azedinho, parecido com o de limão.",
+    "images": {
+      "front": "img/cards/31.webp",
+      "blank": "img/cards-blank/31.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/31.webp"
+    },
+    "values": {
+      "protein": 2.07,
+      "carbohydrate": 1.95,
+      "fiber": 2.53,
+      "calories": 250
+    }
+  },
+  {
+    "id": "32",
+    "name": "Pequi",
+    "sport": "Yoga",
+    "type": "panc",
+    "super": false,
+    "trivia": "Símbolo do Cerrado. Nunca morda o caroço: embaixo da polpa há espinhos finos.",
+    "images": {
+      "front": "img/cards/32.webp",
+      "blank": "img/cards-blank/32.webp",
+      "back": "img/cards/back.webp",
+      "mascot": "img/mascots/32.webp"
+    },
+    "values": {
+      "protein": 2.24,
+      "carbohydrate": 12.54,
+      "fiber": 9.9,
+      "calories": 300
+    }
+  }
+]
